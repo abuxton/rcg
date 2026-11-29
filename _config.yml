@@ -32,3 +32,11 @@ plugins:
 exclude:
   - Gemfile
   - Gemfile.lock
+  # Repository docs and tooling: not site content (GitHub Pages would otherwise publish them)
+  - AGENTS.md
+  - README.md
+  - Makefile
+  - Rakefile
+  - skills
+  - skills-lock.json
+  - docs
