@@ -163,4 +163,4 @@ This is the fifth post in the *Auction* series. It builds on all previous posts:
 4. [**The Auction for patrons: when the party has its own money**]({{ '/posts/2026/09/23/the-auction-for-established-adventurers.html' | relative_url }}) — high-level play with status and consequences.
 
 Browse all posts in this series via the tags:
-[**#the-auction**]({{ '/tags/#the-auction' | relative_url }}) or [**#DnD**]({{ '/tags/#DnD' | relative_url }})
+[**#the-auction**]({{ '/tags/#tag-the-auction' | relative_url }}) or [**#dungeons-and-dragons**]({{ '/tags/#tag-dungeons-and-dragons' | relative_url }})

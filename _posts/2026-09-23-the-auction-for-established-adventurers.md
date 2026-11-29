@@ -84,7 +84,7 @@ This is the fourth post in the *Auction* series. It builds on:
 3. [**The Auction by proxy: bids, secrets and a parlour L(A)RP**]({{ '/posts/2026/09/16/the-auction-proxies-and-parlour-larp.html' | relative_url }}) — proxy play and social leverage mechanics.
 
 Browse all posts in this series via the tags:
-[**#the-auction**]({{ '/tags/#the-auction' | relative_url }}) or [**#DnD**]({{ '/tags/#DnD' | relative_url }})
+[**#the-auction**]({{ '/tags/#tag-the-auction' | relative_url }}) or [**#dungeons-and-dragons**]({{ '/tags/#tag-dungeons-and-dragons' | relative_url }})
 
 This post is an unofficial design response to *The Dwarven Auction*, written
 and illustrated by **Nimrod Cortés** and published by

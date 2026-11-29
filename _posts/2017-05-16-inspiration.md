@@ -21,10 +21,10 @@ TV inspiration can be as fleeting as the shows success. But film to TV cross ove
 
 We have games based in the world of Shakespeare's Midsummer Nights, Rocky Horrors picture show, and St Trinians as examples of theatre inspired games.
 
-Song Lyrics have inspired Films and LARPS alike. Karma Hotel from the [Spooks]() provides a story of a hotel and casino run by a demon and effecting it's clients in mysterious ways. Almost like a [Tales of the Unexpected]() inspired LARP.  
+Song Lyrics have inspired Films and LARPS alike. Karma Hotel from the Spooks provides a story of a hotel and casino run by a demon and effecting it's clients in mysterious ways. Almost like a Tales of the Unexpected inspired LARP.  
 
 Some times these LARPS share their inspiration with things that have crossed all the boundaries of these mediums take a Musketeer LARP, inspired by the book, the film, a stage version, or the TV series!  
 
-Games also take inspiration mixing genres, H.P Lovecrafts Cthulhu horror as inspired writers and gamers in each medium, play, film, books and TV. Delta Green is a RPG series mixing espionage, world wars and conflict, and the Cthulhu mythos. There as even been Delta Green games inspired by [24]() the popular TV series, but set in the UK, bring genre and setting crashing together to make something new.
+Games also take inspiration mixing genres, H.P Lovecrafts Cthulhu horror as inspired writers and gamers in each medium, play, film, books and TV. Delta Green is a RPG series mixing espionage, world wars and conflict, and the Cthulhu mythos. There as even been Delta Green games inspired by 24 the popular TV series, but set in the UK, bring genre and setting crashing together to make something new.
 
 You can and should take inspiration from anything and all you find, don't be afraid to experiment gaming is the perfect medium for rapid proto types and development of these mixed, inspired ideas. But we'll talk about that in another post.

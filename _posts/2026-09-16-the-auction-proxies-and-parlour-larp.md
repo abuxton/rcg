@@ -96,7 +96,7 @@ This is the third post in the *Auction* series. It builds on:
 2. [**The Auction as a heist: turn the keys around**]({{ '/posts/2026/09/09/the-auction-as-a-heist.html' | relative_url }}) — the heist variation and planning approach.
 
 Browse all posts in this series via the tags:
-[**#the-auction**]({{ '/tags/#the-auction' | relative_url }}) or [**#DnD**]({{ '/tags/#DnD' | relative_url }})
+[**#the-auction**]({{ '/tags/#tag-the-auction' | relative_url }}) or [**#dungeons-and-dragons**]({{ '/tags/#tag-dungeons-and-dragons' | relative_url }})
 
 This is an unofficial design response to *The Dwarven Auction*, written and
 illustrated by **Nimrod Cortés** and published by

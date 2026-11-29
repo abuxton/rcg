@@ -10,7 +10,7 @@ image:
 comments: false
 share: true
 ---
-<img src="{{ '/assets/images/rcg-fb-180x180.jpg' | relative_url }}" style='float:left' />Welcome to Red Circle Games, an independent effort to gather musings on Role Playing Games and Live Role Playing Games (RPG, LRP,LARP and L(A)RP). Regardless of the origin or inspiration.
+<img src="{{ '/assets/images/rcg-fb-180x180.jpg' | relative_url }}" alt="Red Circle Games logo" style='float:left' />Welcome to Red Circle Games, an independent effort to gather musings on Role Playing Games and Live Role Playing Games (RPG, LRP,LARP and L(A)RP). Regardless of the origin or inspiration.
 
 Here you will find my independent musings about gaming, technology in relationship to gaming RPG and LRP as well as thoughts on creative endeavours in for RPG and L(A)RP.    
 

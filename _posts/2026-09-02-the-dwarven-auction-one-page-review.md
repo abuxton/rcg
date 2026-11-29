@@ -68,7 +68,7 @@ This is the first post in the *Auction* series. Later posts explore the same
 one-page adventure from different viewpoints and build on the ideas introduced here.
 
 Browse all posts in this series via the tags:
-[**#the-auction**]({{ '/tags/#the-auction' | relative_url }}) or [**#DnD**]({{ '/tags/#DnD' | relative_url }})
+[**#the-auction**]({{ '/tags/#tag-the-auction' | relative_url }}) or [**#dungeons-and-dragons**]({{ '/tags/#tag-dungeons-and-dragons' | relative_url }})
 
 ## Credit where it belongs
 

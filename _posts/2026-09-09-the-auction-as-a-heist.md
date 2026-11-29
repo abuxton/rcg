@@ -99,7 +99,7 @@ This is the second post in the *Auction* series. It builds on:
 1. [**The Dwarven Auction: one page, one very busy hour**]({{ '/posts/2026/09/02/the-dwarven-auction-one-page-review.html' | relative_url }}) — the original security scenario and one-page review.
 
 Browse all posts in this series via the tags:
-[**#the-auction**]({{ '/tags/#the-auction' | relative_url }}) or [**#DnD**]({{ '/tags/#DnD' | relative_url }})
+[**#the-auction**]({{ '/tags/#tag-the-auction' | relative_url }}) or [**#dungeons-and-dragons**]({{ '/tags/#tag-dungeons-and-dragons' | relative_url }})
 
 This is a new, unofficial response to *The Dwarven Auction*, written and
 illustrated by **Nimrod Cortés** and published by

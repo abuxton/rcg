@@ -6,7 +6,7 @@ category: posts
 tags: ["rcg", "ttrpg", "larp", "technology"]
 ---
 
-<img src="{{ '/assets/images/rcg-fb-180x180.jpg' | relative_url }}" style='float:left' /> Welcome to Red Circle Games, an independent effort to gather my musings on Role Playing and Live Role Playing Games (RPG, LRP,LARP and LaRP). Regardless of the origin, be it International, Nordic, European, English.
+<img src="{{ '/assets/images/rcg-fb-180x180.jpg' | relative_url }}" alt="Red Circle Games logo" style='float:left' /> Welcome to Red Circle Games, an independent effort to gather my musings on Role Playing and Live Role Playing Games (RPG, LRP,LARP and LaRP). Regardless of the origin, be it International, Nordic, European, English.
 
 
 There will be a mixture over time of system ideas, event concepts, scenarios and also more than a few observations on style, safety and general gaming.
