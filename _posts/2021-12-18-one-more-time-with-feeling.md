@@ -3,7 +3,7 @@ layout: post
 title: "One more time with Feeling!"
 description: "One last attempt at some LARP inspired creativity"
 category:
-tags: ['ideation','rcg', 'new','larp', 'blog']
+tags: ["rcg", "ideation", "larp"]
 image:
  feature:
  credit:

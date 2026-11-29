@@ -87,7 +87,7 @@ share: true
 
 **Rules derived from codebase patterns:**
 - `layout` is always `post` for blog posts, `page` for static pages
-- `tags` is a JSON-style array of **quoted, lowercase, hyphenated** strings
+- `tags` is a JSON-style array of **quoted, lowercase, hyphenated** strings, chosen from the **Tag vocabulary** in `AGENTS.md`
 - `category` is `posts` or omitted — never capitalised or plural
 - `comments: false` and `share: true` are the site defaults — preserve them
 - `image.feature` is left blank unless a specific image path is provided

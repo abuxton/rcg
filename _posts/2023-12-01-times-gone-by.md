@@ -3,7 +3,7 @@ layout: post
 title: "Time Gone by"
 description: "How time flies when you're avoiding problems"
 category:
-tags: ["TTPRG","D&D","GM","facebook","DM"]
+tags: ["ttrpg", "dungeons-and-dragons", "campaigns", "rcg"]
 image:
  feature:
  credit:

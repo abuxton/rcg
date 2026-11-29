@@ -3,7 +3,7 @@ layout: post
 title: "Game Licensing "
 description: ""
 category: "posts"
-tags: licensing,OGL,Rebellion,GPL
+tags: ["licensing", "larp", "ttrpg"]
 image:
  feature:
  credit:

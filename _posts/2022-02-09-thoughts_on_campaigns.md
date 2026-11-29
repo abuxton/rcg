@@ -3,7 +3,7 @@ layout: post
 title: "Thoughts on a New Campaign"
 description: "I started to formulate a TTRPG campaign, classic D&D 5E, Forgotten Realms. This is how it started."
 category:
-tags: ["TTPRG","D&D","GM","facebook","DM"]
+tags: ["ttrpg", "dungeons-and-dragons", "campaigns", "game-mastering", "discord"]
 image:
  feature:
  credit:

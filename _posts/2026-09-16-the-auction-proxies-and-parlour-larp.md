@@ -3,7 +3,7 @@ layout: post
 title: "The Auction by proxy: bids, secrets and a parlour L(A)RP"
 description: "Using an auction to introduce rival patrons, then taking the same idea into a small parlour L(A)RP."
 category: posts
-tags: ["l(a)rp", rpg, parlour-larp, game-design, auction, "the-auction", DnD]
+tags: ["ttrpg", "larp", "parlour-larp", "the-auction", "adventure-design", "dungeons-and-dragons"]
 image:
   feature:
   credit:

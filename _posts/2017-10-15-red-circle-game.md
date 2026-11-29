@@ -4,7 +4,7 @@ title: "Red Circle Game"
 date:   2017-10-15 12:00:01 +0100
 description: "What is a red circle game"
 category:
-tags: ['LaRP','rcg','freeform']
+tags: ["larp", "rcg", "freeform", "game-design", "safety"]
 image:
  feature:
  credit:

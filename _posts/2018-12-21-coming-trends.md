@@ -3,7 +3,7 @@ layout: post
 title: "Coming Trends"
 description: "Discussion of changes in LaRP and what may come"
 category:
-tags: ['LaRP','trends','tech','game-design']
+tags: ["larp", "technology", "trends"]
 image:
  feature:
  credit:

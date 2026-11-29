@@ -3,7 +3,7 @@ layout: post
 title: "The Auction for patrons: when the party has its own money"
 description: "A mid- to high-level RPG version of the auction, built around status, competing interests and consequences."
 category: posts
-tags: [rpg, high-level-play, adventure-design, game-design, "the-auction", DnD]
+tags: ["ttrpg", "the-auction", "adventure-design", "dungeons-and-dragons"]
 image:
   feature:
   credit:

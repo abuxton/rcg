@@ -3,7 +3,7 @@ layout: post
 title: "The Auction as a heist: turn the keys around"
 description: "Reframing an auction-house security scenario as a planning-led RPG heist."
 category: posts
-tags: [rpg, heist, adventure-design, game-design, "the-auction", DnD]
+tags: ["ttrpg", "the-auction", "adventure-design", "dungeons-and-dragons"]
 image:
   feature:
   credit:

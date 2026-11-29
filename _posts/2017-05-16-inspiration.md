@@ -3,7 +3,7 @@ layout: post
 title: "Inspiration"
 description: ""
 category:
-tags: [film,music,movies,books,inspiration]
+tags: ["inspiration", "film", "larp"]
 image:
  feature:
  credit:

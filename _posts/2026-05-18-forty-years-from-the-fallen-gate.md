@@ -3,7 +3,7 @@ layout: post
 title: "Forty Years from the Fallen Gate — A Preface"
 description: "A working preface for a book about forty years of gaming — short stories drawn from borrowed worlds, created campaigns, and the people who made them matter."
 category: posts
-tags: ["rpg","ttrpg","larp","l(a)rp","writing","dungeons-and-dragons","retrospective","preface"]
+tags: ["writing", "short-stories", "retrospective", "ttrpg", "larp", "dungeons-and-dragons", "fantasy"]
 image:
  feature:
  credit:

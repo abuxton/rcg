@@ -3,7 +3,7 @@ layout: post
 title: "Restarting a Weekly TTRPG Campaign"
 description: "Choosing a fresh campaign, rebuilding a regular table, and using Discord and AI carefully to make the weekly game sustainable."
 category: posts
-tags: ["TTRPG","campaigns","GM","discord","AI","blades-in-the-dark","dragonbane","dnd","one-shots"]
+tags: ["ttrpg", "campaigns", "session-zero", "game-mastering", "game-systems", "discord", "ai", "blades-in-the-dark", "dragonbane", "dungeons-and-dragons"]
 image:
  feature:
  credit:

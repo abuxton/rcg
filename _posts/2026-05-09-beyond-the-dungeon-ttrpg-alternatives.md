@@ -3,7 +3,7 @@ layout: post
 title: "Beyond the Dungeon — The Abundance of Alternatives to Dungeons and Dragons"
 description: "A survey of the wide and genuinely excellent landscape of TTRPG alternatives to D&D, from cyberpunk dystopias to eldritch horror, corporate-sponsored assassins to the dark streets of Duskvol, and why the best thing that ever happened to this hobby might be Wizards of the Coast making everyone furious."
 category: posts
-tags: ["TTRPG","dnd","alternatives","shadowrun","cyberpunk","call-of-cthulhu","delta-green","free-league","blades-in-the-dark","pathfinder","palladium","kickstarter","OSR","dragonbane","RPG"]
+tags: ["ttrpg", "game-systems", "dungeons-and-dragons", "shadowrun", "cyberpunk", "call-of-cthulhu", "delta-green", "free-league", "blades-in-the-dark", "pathfinder", "dragonbane", "kickstarter", "licensing"]
 image:
  feature:
  credit:

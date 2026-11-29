@@ -3,7 +3,7 @@ layout: post
 title: "The Auction layer cake: one venue, four points of view"
 description: "Collecting four ways to develop a one-page adventure without losing the clarity that made it work."
 category: posts
-tags: ["l(a)rp", rpg, adventure-design, one-page-adventure, game-design, "the-auction", DnD]
+tags: ["ttrpg", "larp", "parlour-larp", "the-auction", "adventure-design", "dungeons-and-dragons", "one-page-adventure"]
 image:
   feature:
   credit:

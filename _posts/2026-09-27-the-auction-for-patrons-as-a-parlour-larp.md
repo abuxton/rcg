@@ -3,7 +3,7 @@ layout: post
 title: "The Auction for patrons as a parlour L(A)RP"
 description: "Turning established adventurers, contested lots and social consequences into a small, playable parlour L(A)RP."
 category: posts
-tags: ["l(a)rp", parlour-larp, game-design, auction, adventure-design, "the-auction", DnD]
+tags: ["larp", "parlour-larp", "the-auction", "adventure-design", "dungeons-and-dragons"]
 image:
   feature:
   credit:

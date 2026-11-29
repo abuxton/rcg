@@ -3,7 +3,7 @@ layout: post
 title: "Digital RPG Books and Why Humble Bundle Deserves Your Attention"
 description: "A look at digital tabletop RPG books, how platforms like Humble Bundle make them accessible and affordable, and why buying a bundle can do more than just fill your hard drive."
 category: posts
-tags: ["TTRPG","digital","humble-bundle","books","PDF","pathfinder","paizo","chaosium","accessibility","charity","RPG"]
+tags: ["ttrpg", "digital-books", "drivethrurpg", "pathfinder", "call-of-cthulhu", "shadowrun"]
 image:
  feature:
  credit:

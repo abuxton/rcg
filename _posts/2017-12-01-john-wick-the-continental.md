@@ -3,7 +3,7 @@ layout: post
 title: "John Wick, the Continental"
 description: ""
 category:
-tags: ['film','props','john-wick','airsoft','settings',]
+tags: ["larp", "john-wick", "film", "props", "airsoft", "inspiration"]
 image:
  feature:
  credit:

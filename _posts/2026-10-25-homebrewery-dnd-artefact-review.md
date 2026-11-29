@@ -3,7 +3,7 @@ layout: post
 title: "The Homebrewery: Familiar Pages for Strange Things"
 description: "Trying The Homebrewery as a practical way to turn Dungeons & Dragons ideas into readable, official-material-inspired handouts."
 category: posts
-tags: ["dnd","ttrpg","game-mastering","homebrewery","game-design"]
+tags: ["ttrpg", "dungeons-and-dragons", "homebrewery", "tools", "self-publishing", "review"]
 image:
  feature:
  credit:

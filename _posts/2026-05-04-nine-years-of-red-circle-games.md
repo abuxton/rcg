@@ -3,7 +3,7 @@ layout: post
 title: "Nine Years of Red Circle Games — A Retrospective"
 description: "A look back at nine years of posts, the themes that kept coming back, the ideas that never made it out of the drafts folder, and where I think the conversation is going next."
 category: posts
-tags: ["retrospective","rcg","TTRPG","LRP","LARP","AI","technology","game-design","summary"]
+tags: ["rcg", "retrospective", "ttrpg", "larp", "ai", "technology", "game-design"]
 image:
  feature:
  credit:

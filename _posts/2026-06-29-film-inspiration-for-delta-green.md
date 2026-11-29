@@ -3,7 +3,7 @@ layout: post
 title: "Film Inspiration for Delta Green: Horror in Enclosed Spaces"
 description: "A look at the films that capture the atmosphere of Delta Green games — from The Keep to Dog Soldiers — and what they share with the setting's particular brand of cosmic horror."
 category: posts
-tags: ["delta-green", "call-of-cthulhu", "rpg", "game-design", "horror", "film", "inspiration"]
+tags: ["ttrpg", "delta-green", "call-of-cthulhu", "horror", "film", "inspiration"]
 image:
   feature:
   credit:
