@@ -11,19 +11,23 @@
 
 - **Stack**: Ruby · Jekyll 4.3 · Bundler 2.5.23 · kramdown · jekyll-feed
 - **Theme**: minima (customised via `_layouts/` and `_includes/`)
-- **Live branch**: `gh-pages` — all blog content lives here
-- **Repo-level config**: `main` branch — CI workflows, Copilot setup, docs
+- **Branch**: `main` holds everything — posts, layouts, config, CI and agent config
+- **Deploy**: the `Site` GitHub Actions workflow builds and deploys `main` to GitHub Pages
 
 ---
 
 ## Branch Strategy
 
-| Branch | Purpose |
-|--------|---------|
-| `gh-pages` | Live site content — posts, drafts, layouts, config |
-| `main` | Repository meta — `.github/workflows/`, `docs/`, Copilot config |
+There is one long-lived branch: **`main`**. Everything lives there, and every push to `main`
+deploys the site.
 
-**Always confirm the active branch before editing content.** Blog posts and site files belong on `gh-pages`.
+- Work on a short-lived branch (`posts/<slug>`, `fix/<topic>`, `chore/<topic>`) and open a pull
+  request into `main`
+- The `Site` workflow must pass on the pull request before merging
+- Branches are deleted automatically after merge
+
+`gh-pages` is the old publishing branch. It is kept read-only for history and is no longer
+deployed; do not target it.
 
 ---
 
@@ -92,7 +96,7 @@ share: true
 ```
 
 - `tags` must be lowercase and hyphenated (e.g. `game-design`, not `Game Design`)
-- Pick tags from the **Tag vocabulary** below; only add a new tag when a second post is likely to share it
+- Pick tags from `_data/tags.yml`; only add a new tag there when a second post is likely to share it
 
 ### Tag vocabulary
 
@@ -103,17 +107,9 @@ and break the page, so every post must use the canonical spellings below.
 Every post gets **one format tag**, then **one or more subject tags**, plus any
 system/setting or series tag that applies. Aim for 3–8 tags.
 
-| Group | Tags |
-|-------|------|
-| Format (required, pick at least one) | `ttrpg`, `larp`, `parlour-larp`, `card-games` |
-| Craft | `game-design`, `adventure-design`, `one-page-adventure`, `game-mastering`, `campaigns`, `session-zero`, `game-systems`, `freeform`, `play-by-mail`, `mvp`, `props`, `safety`, `airsoft` |
-| Writing and publishing | `writing`, `short-stories`, `self-publishing`, `drivethrurpg`, `homebrewery`, `kickstarter`, `digital-books`, `licensing` |
-| Technology | `technology`, `tools`, `ai`, `discord`, `online-play`, `trends` |
-| Genre | `horror`, `fantasy`, `science-fiction`, `cyberpunk`, `noir` |
-| Systems, settings and publishers | `dungeons-and-dragons`, `ravenloft`, `pathfinder`, `dragonbane`, `vaesen`, `free-league`, `call-of-cthulhu`, `delta-green`, `blades-in-the-dark`, `shadowrun`, `tales-from-the-loop`, `2000ad`, `john-wick`, `magic-the-gathering` |
-| Series | `the-auction` |
-| Post type | `review`, `history`, `retrospective`, `inspiration`, `film`, `terminology` |
-| About the site | `rcg`, `ideation` |
+The allowed tags, grouped by kind, are listed in **[`_data/tags.yml`](_data/tags.yml)**. That file is the
+single source of truth, and `scripts/check_posts.rb` rejects any tag not in it. To add a tag, add it
+to the right group in the same pull request as the post that uses it.
 
 Canonical spellings to use instead of common variants:
 
@@ -190,9 +186,13 @@ Canonical spellings to use instead of common variants:
 
 ## Build and Deployment
 
-The site is deployed automatically by **GitHub Pages** when commits are pushed to the `gh-pages` branch. There is no manual deployment step.
+The site is built and deployed by the **`Site`** workflow (`.github/workflows/site.yml`):
 
-- GitHub Actions workflows (if any) live in `.github/workflows/` on `main`
+- **Pull requests:** check posts (`scripts/check_posts.rb`), build with Jekyll from the
+  `Gemfile`, and check internal links and images with html-proofer
+- **Push to `main`:** the same checks, then deploy to GitHub Pages
+- Local builds and production use the same Jekyll version and plugins (from `Gemfile.lock`),
+  and the same Ruby (from `.ruby-version`)
 - Build output goes to `_site/` — **never commit this directory**
 - `.jekyll-cache/` is also gitignored — do not commit
 
@@ -217,28 +217,41 @@ tmp/
 
 ## Testing
 
-There is no automated test suite for post content. The `make test` target validates the Makefile itself (runs `help` + `build`).
-
-To validate a new post or layout change:
+Run the same checks as CI before opening a pull request:
 
 ```bash
-make build   # must complete without errors
+make check   # build, then check front matter, tags and internal links
 make serve   # visually inspect at http://localhost:4000
 ```
 
-Check for:
-- Valid YAML front matter (malformed front matter silently breaks the build)
-- Correct post filename format `YYYY-MM-DD-slug.md`
+To run the workflow itself locally, use [act](https://github.com/nektos/act):
+
+```bash
+act pull_request -W .github/workflows/site.yml -j build -P ubuntu-latest=catthehacker/ubuntu:act-latest
+```
+
+`scripts/check_posts.rb` fails on:
+
+- Invalid YAML front matter or a filename not in `YYYY-MM-DD-slug.md` form
+- A `category` other than `posts`, or the plural `categories:` key
+- Tags that are missing, not a list, or not in `_data/tags.yml`
+- Liquid in a Markdown file that has no front matter and is not excluded in `_config.yml`
+
+html-proofer fails on broken internal links, missing `#anchors` and images without `alt` text.
+
+Also check for:
 - No broken internal links (use relative URLs via `{{ '/path/' | relative_url }}`)
 
 ---
 
 ## Pull Request Guidelines
 
-- Target branch for content changes: `gh-pages`
-- Target branch for repo/CI changes: `main`
+- Target branch for all changes: `main`
+- One topic per pull request; the `Site` check must pass
+- Pull requests are squash-merged, so the PR title becomes the commit message — use the
+  conventional-commit format for it
 - Commit message format: `type(scope): short description` (conventional commits)
-- Run `make build` locally before opening a PR to catch Jekyll errors
+- Run `make check` locally before opening a PR
 - Do not include `_site/` or lock file changes unrelated to gem updates
 
 ---

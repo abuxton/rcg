@@ -11,7 +11,7 @@
 When generating or editing any content in this repository:
 
 1. **Read AGENTS.md first** — it is the authoritative reference for this project
-2. **Respect the branch model** — blog content lives on `gh-pages`; repo/CI files live on `main`
+2. **Work against `main`** — it holds everything (content, layouts, CI, agent config); open PRs into `main`, never `gh-pages`
 3. **Apply the closest instruction file** — files in `.github/instructions/` apply automatically
    by file glob; see the [Custom Instructions](#custom-instructions) section below
 4. **Scan before you write** — examine existing posts and layouts for established patterns;
@@ -36,7 +36,7 @@ When generating or editing any content in this repository:
 | JS | jQuery + Bootstrap JS + WOW.js + FitText.js |
 | Templating | Liquid (Jekyll built-in) |
 | Plugins | `jekyll-feed` only |
-| Deployment | GitHub Pages (auto-deploy on push to `gh-pages`) |
+| Deployment | GitHub Pages via the `Site` Actions workflow (deploys on push to `main`) |
 
 > **Version compatibility**: Never suggest Jekyll 5.x features, Ruby 3.3+ syntax without
 > verification, or Bootstrap 4/5 classes — the live site uses Bootstrap 3 grid and components.
@@ -55,7 +55,7 @@ on files matching their `applyTo` glob. Copilot should honour all rules within t
 | `markdown-gfm.instructions.md` | `**/*.md` | GitHub Flavored Markdown rules |
 | `markdown-accessibility.instructions.md` | `**/*.md` | Inclusive documentation practices |
 | `a11y.instructions.md` | `**` | WCAG 2.2 AA — applies when editing HTML layouts/includes |
-| `github-actions-ci-cd-best-practices.instructions.md` | `.github/workflows/*.yml` | CI/CD workflow standards (applies to `main` branch files) |
+| `github-actions-ci-cd-best-practices.instructions.md` | `.github/workflows/*.yml` | CI/CD workflow standards (applies to workflow files) |
 | `makefile.instructions.md` | `**/Makefile` | GNU Make best practices |
 | `html-css-style-color-guide.instructions.md` | `**/*.html, **/*.css, **/*.js` | Accessible colour and style rules |
 | `agent-skills.instructions.md` | `**/skills/**/SKILL.md` | Agent skill authoring standards |
@@ -226,8 +226,9 @@ new-target: bootstrap  ## Short description for help output
 
 ## Git and Branch Conventions
 
-- **Content changes** → `gh-pages` branch
-- **CI/workflow/Copilot config changes** → `main` branch
+- **All changes** → short-lived branch, pull request into `main`
+- Run `make check` before opening the PR; the `Site` workflow runs the same checks
+- Pick post tags from `_data/tags.yml` (the build fails on unknown tags)
 - Commit message format: `type(scope): short description` (conventional commits)
   - `docs(post): add post on session zero practices`
   - `fix(layout): correct navbar collapse on subpages`
@@ -248,4 +249,4 @@ new-target: bootstrap  ## Short description for help output
 - ❌ Do not commit `_site/` or `.jekyll-cache/` — they are gitignored
 - ❌ Do not invent facts about real game systems, publishers, or events
 - ❌ Do not use American English spellings in post content
-- ❌ Do not push content changes to `main` or CI changes to `gh-pages`
+- ❌ Do not target `gh-pages` — it is the retired publishing branch
