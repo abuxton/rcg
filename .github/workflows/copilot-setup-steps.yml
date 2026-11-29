@@ -24,13 +24,10 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
-        with:
-          ref: gh-pages
 
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          # Keep this in sync with the Ruby version locked by the gh-pages Gemfile.
-          ruby-version: "3.2.3"
+          # Ruby version comes from .ruby-version
           bundler-cache: true
           working-directory: .

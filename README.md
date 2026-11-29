@@ -42,10 +42,11 @@ Makefile       # Build, serve, clean, test targets
 
 ## Branch Strategy
 
-| Branch | Purpose |
-|--------|---------|
-| `gh-pages` | **Live site content** — posts, drafts, layouts, config |
-| `main` | **Repository meta** — CI workflows, Copilot config, docs |
+Everything lives on **`main`**. Work on a short-lived branch and open a pull request into
+`main`. The [`Site` workflow](.github/workflows/site.yml) checks every pull request, and deploys
+the site to GitHub Pages when the pull request is merged.
+
+`gh-pages` is the retired publishing branch, kept read-only for history.
 
 ## Local Development
 
@@ -54,7 +55,7 @@ make bootstrap   # Install Bundler 2.5.23
 make build       # Install gems + build site to _site/
 make serve       # Install gems + serve at http://localhost:4000 with live reload
 make clean       # Remove _site/ and .jekyll-metadata
-make test        # Validate Makefile workflow
+make check       # Build + check front matter, tags and internal links (same as CI)
 ```
 
 ## Agentic Usage

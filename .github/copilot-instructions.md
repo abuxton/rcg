@@ -1,124 +1,252 @@
-# GitHub Copilot Instructions for Red Circle Games (rcg)
+# GitHub Copilot Instructions — Red Circle Games
 
-## Project Overview
-
-This repository powers **Red Circle Games** ([redcirclegames.co.uk](https://redcirclegames.co.uk)), a GitHub Pages blog written in Jekyll. The blog documents musings, development notes, and creative work related to **tabletop Role Playing Games (RPG)** and **Live Action Role Play (L(A)RP)** game development. The terms LRP and LARP are also used — see the terminology table below.
-
-The live site content lives on the **`gh-pages`** branch. The `main` branch holds repository-level configuration (CI, Copilot setup, docs).
+> **Start here**: Read [`AGENTS.md`](../AGENTS.md) at the repository root for full agent context —
+> branch strategy, setup commands, post conventions, writing style, and common gotchas.
+> The sections below extend that context with Copilot-specific guidance.
 
 ---
 
-## Domain Knowledge: Tabletop & Live Action Gaming
+## Priority Guidelines
 
-This blog covers the following subjects — always write with knowledge of these topics:
+When generating or editing any content in this repository:
 
-- **RPG** – Role Playing Games (tabletop, narrative, and rules-driven)
-- **L(A)RP / LRP / LARP** – Live Action Role Play; the RCG preferred acronym is `L(A)RP` (see glossary)
-- **Game development practices** – applying software/product development ideas (MVP, iteration, versioning, licensing) to game design
-- **Worldbuilding** – setting creation, lore, consistency, narrative structure
-- **Game mechanics** – rule systems, dice mechanics, balance, playtesting
-- **Props and costume** – physical props for LRP events
-- **Campaign design** – multi-session story arcs, session zero, player/NPC dynamics
-- **Technology in gaming** – AI tools for GMs, VTTs (Virtual Table Tops), play-by-mail/post, digital aids
-- **Game licensing** – Creative Commons, OGL, and open licensing for game content
-
-### Key Terminology (always use these consistently)
-
-| Term | Meaning |
-|------|---------|
-| `L(A)RP` | Live (Action) Role Play — the RCG preferred form |
-| `LRP` | Live Role Play — British convention |
-| `LARP` | Live Action Role Play — North American convention |
-| `RPG` | Role Playing Game |
-| `NPC` | Non Player Character — part of the game organisation |
-| `DPC` | Directed Player Character — player who accepts GM direction |
-| `GM` | Game Master / Referee |
-| `Session Zero` | Pre-campaign setup session establishing tone, safety, and expectations |
-| `MVP` | Minimum Viable Product (used in game design context) |
+1. **Read AGENTS.md first** — it is the authoritative reference for this project
+2. **Work against `main`** — it holds everything (content, layouts, CI, agent config); open PRs into `main`, never `gh-pages`
+3. **Apply the closest instruction file** — files in `.github/instructions/` apply automatically
+   by file glob; see the [Custom Instructions](#custom-instructions) section below
+4. **Scan before you write** — examine existing posts and layouts for established patterns;
+   match them exactly rather than applying external conventions
+5. **Prioritise consistency** over newer language features or external best practices
+6. **Never invent domain facts** — if unsure about a game system, mechanic, or real event,
+   flag it as opinion or omit it
 
 ---
 
-## Repository & Blog Structure
+## Technology Stack (detected)
 
-The blog is built with **Jekyll** using the `minima` theme. Key directories on `gh-pages`:
+| Component | Version / Detail |
+|-----------|-----------------|
+| Jekyll | `~> 4.3` (see `Gemfile`) |
+| Ruby | `RUBY_VERSION` env (system Ruby) |
+| Bundler | `2.5.23` (pinned in `Makefile`) |
+| Markdown renderer | `kramdown` (CommonMark-compatible) |
+| Theme | `minima` — customised via `_layouts/` and `_includes/` |
+| CSS framework | Bootstrap 3 (`css/bootstrap.min.css`) |
+| Icon set | Font Awesome (`font-awesome/`) |
+| JS | jQuery + Bootstrap JS + WOW.js + FitText.js |
+| Templating | Liquid (Jekyll built-in) |
+| Plugins | `jekyll-feed` only |
+| Deployment | GitHub Pages via the `Site` Actions workflow (deploys on push to `main`) |
 
-```
-_posts/        # Published blog posts (YYYY-MM-DD-title.md)
-_drafts/       # Draft posts (not published)
-_layouts/      # Custom page layouts
-_includes/     # Reusable template fragments
-assets/        # Images and static files
-_config.yml    # Jekyll site configuration
-Gemfile        # Ruby gem dependencies
-```
+> **Version compatibility**: Never suggest Jekyll 5.x features, Ruby 3.3+ syntax without
+> verification, or Bootstrap 4/5 classes — the live site uses Bootstrap 3 grid and components.
 
-### Post Front Matter
+---
 
-All posts and pages use Jekyll front matter. A standard post looks like:
+## Custom Instructions
+
+The following instruction files in `.github/instructions/` apply automatically when working
+on files matching their `applyTo` glob. Copilot should honour all rules within them:
+
+| File | Applies to | Purpose |
+|------|-----------|---------|
+| `markdown-content-creation.instructions.md` | `**/*.md` | Blog post structure and content standards |
+| `markdown.instructions.md` | `**/*.md` | CommonMark spec compliance |
+| `markdown-gfm.instructions.md` | `**/*.md` | GitHub Flavored Markdown rules |
+| `markdown-accessibility.instructions.md` | `**/*.md` | Inclusive documentation practices |
+| `a11y.instructions.md` | `**` | WCAG 2.2 AA — applies when editing HTML layouts/includes |
+| `github-actions-ci-cd-best-practices.instructions.md` | `.github/workflows/*.yml` | CI/CD workflow standards (applies to workflow files) |
+| `makefile.instructions.md` | `**/Makefile` | GNU Make best practices |
+| `html-css-style-color-guide.instructions.md` | `**/*.html, **/*.css, **/*.js` | Accessible colour and style rules |
+| `agent-skills.instructions.md` | `**/skills/**/SKILL.md` | Agent skill authoring standards |
+| `shell.instructions.md` | Shell scripts | Shell scripting best practices |
+
+---
+
+## Writing Blog Posts
+
+### Established front matter pattern
+
+Scan recent posts under `_posts/` — the canonical pattern is:
 
 ```yaml
 ---
 layout: post
 title: "Your Post Title"
-date: YYYY-MM-DD
-tags: [rpg, larp, game-design]   # use lowercase, hyphenated tags
+description: "One or two sentence summary."
+category: posts
+tags: ["tag-one","tag-two","tag-three"]
 image:
-  feature:
-  credit:
-  creditlink:
+ feature:
+ credit:
+ creditlink:
 comments: false
 share: true
 ---
 ```
 
-### Post Naming Convention
+**Rules derived from codebase patterns:**
+- `layout` is always `post` for blog posts, `page` for static pages
+- `tags` is a JSON-style array of **quoted, lowercase, hyphenated** strings, chosen from the **Tag vocabulary** in `AGENTS.md`
+- `category` is always `posts` — never omitted, capitalised or plural (`categories:`); keep any existing `permalink:` on older posts, it preserves their original URL
+- `comments: false` and `share: true` are the site defaults — preserve them
+- `image.feature` is left blank unless a specific image path is provided
+- `description` is used for `<meta name="description">` — keep it under 160 characters
+- Filename: `YYYY-MM-DD-slug-with-hyphens.md` in `_posts/`; no date prefix in `_drafts/`
 
-Posts must follow the Jekyll naming pattern: `YYYY-MM-DD-slug-with-hyphens.md`
+### Writing style (enforced)
+
+- **Voice**: first-person, personal, reflective — this is a hobby blog, not a publication
+- **Tone**: informal but thoughtful; conversational and opinionated
+- **English**: British spelling — `colour`, `organisation`, `licence` (noun), `practise` (verb),
+  `recognise`, `programme`, `artefact`, `manoeuvre`
+- **Acronyms**: expand on first use — `Live Action Role Play (L(A)RP)`, then use `L(A)RP`
+- **RCG preferred form**: `L(A)RP` — not `LARP` or `LRP` alone (unless quoting a specific convention)
+- **Cross-links**: use `{{ '/glossary/' | relative_url }}` Liquid syntax for internal links
+- **Game names**: italicise real game titles — *Dungeons & Dragons*, *Cyberpunk RED*,
+  *Vampire: the Masquerade*, *Blades in the Dark*, *Shadowrun*
+- **No marketing language**, no bullet-point listicles unless the content genuinely suits it
+- **Flag speculation**: use "I think", "in my view", "arguably" — do not state opinions as facts
+
+### Domain terminology (always consistent)
+
+| Term | Use |
+|------|-----|
+| `L(A)RP` | RCG preferred — Live (Action) Role Play |
+| `LRP` | British convention — acceptable as alternative |
+| `LARP` | North American convention — acceptable as alternative |
+| `RPG` | Role Playing Game |
+| `TTRPG` | Tabletop Role Playing Game |
+| `NPC` | Non Player Character (game org side) |
+| `DPC` | Directed Player Character |
+| `GM` | Game Master / Referee |
+| `Session Zero` | Pre-campaign setup session |
+| `MVP` | Minimum Viable Product (used in game design context) |
 
 ---
 
-## Writing Style & Tone
+## Liquid Templating Patterns
 
-- Write in a **personal, reflective, first-person** voice — this is a personal hobby blog
-- The tone is **informal but thoughtful** — conversational, opinionated, curious
-- Use British English spelling (e.g. `colour`, `organisation`, `licence`)
-- Avoid marketing language or formal academic tone
-- When referencing games/systems, prefer accurate names (e.g. *Dungeons & Dragons*, *Cyberpunk RED*, *Vampire: the Masquerade*)
-- Acronyms should be expanded on first use: `Live Action Role Play (L(A)RP)`
-- Cross-link to the glossary page (`/glossary/`) when introducing specialist terminology
+Patterns observed in `_layouts/` and `_includes/` — match exactly:
+
+```liquid
+{{ '/path/to/page/' | relative_url }}        # internal links — always use relative_url
+{{ page.title | escape }}                    # escape user-supplied strings
+{{ page.date | date: "%b %-d, %Y" }}         # date format used in post meta
+{{ page.date | date_to_xmlschema }}          # ISO format for datetime attributes
+{{ page.description | default: site.description | strip_html | strip_newlines }}
+{{ page.lang | default: site.lang | default: 'en' }}
+{% assign hero_num = page.url | size | modulo: 6 | plus: 1 %}  # hero image rotation pattern
+{% if site.disqus.shortname %}{% include disqus_comments.html %}{% endif %}
+```
+
+**Rules:**
+- Always use `| relative_url` for any path starting with `/` — never hardcode the domain
+- Use `| escape` on any output that comes from page/site variables in an HTML attribute
+- The `{% if %}...{% endif %}` guard pattern is used throughout — preserve conditional includes
+- Indentation in Liquid files is 2 spaces
 
 ---
 
-## Jekyll Development
+## HTML/CSS Layout Patterns
 
-- Build site: `bundle exec jekyll build`
-- Serve locally: `bundle exec jekyll serve`
-- Ruby version: use the version specified in `Gemfile` / `.ruby-version` if present
-- All gem commands should be run with `bundle exec`
-- The `Gemfile.lock` should be committed and kept up to date
+**Bootstrap 3 grid** (do not upgrade to Bootstrap 4/5):
+```html
+<div class="container">
+  <div class="row">
+    <div class="col-lg-10 col-lg-offset-1">
+      <!-- content -->
+    </div>
+  </div>
+</div>
+```
+
+**Navbar**: `navbar-default navbar-fixed-top` — Bootstrap 3 pattern; preserve `data-toggle`,
+`data-target` attributes exactly.
+
+**Schema.org microdata** on post articles:
+```html
+<article itemscope itemtype="http://schema.org/BlogPosting">
+  <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">...</time>
+  <div itemprop="articleBody">{{ content }}</div>
+</article>
+```
+
+**SASS files** (`_sass/_base.scss`, `_sass/_mixins.scss`) — minimal; keep additions
+in the same file rather than creating new partials unless the addition is substantial.
 
 ---
 
-## Copilot Guidance
+## Jekyll Configuration Rules
 
-### When writing or editing blog posts:
-- Ensure front matter is complete and valid YAML
-- Posts go in `_posts/` with correct date-based filename
-- Drafts go in `_drafts/` without a date prefix
-- Tag selection should reflect the post's primary subjects from the domain list above
-- Do not invent facts about real game systems — note when something is opinion or speculation
+- `_config.yml` changes require restarting `jekyll serve` — note this in any response
+- `markdown: kramdown` — do not suggest switching renderers
+- `baseurl: ""` — the site is at domain root; all paths use `relative_url` filter
+- `exclude:` list in `_config.yml` is intentional — do not remove entries
 
-### When editing Jekyll configuration or templates:
-- Test changes work with `bundle exec jekyll build` before committing
-- The site uses `minima` theme; customisations should go in `_layouts/` or `_includes/`
-- Keep `_config.yml` changes minimal and well-commented
+---
 
-### When working on GitHub Actions or CI:
-- Workflows live in `.github/workflows/`
-- The Copilot setup steps workflow is `.github/workflows/copilot-setup-steps.yml`
-- Always pin action versions using commit SHAs or explicit version tags
+## Build and Makefile Conventions
 
-### General:
-- The default working branch for blog content is `gh-pages`
-- Repository-level files (workflows, Copilot config, docs) live on `main`
-- Do not commit `_site/` or `.jekyll-cache/` — these are gitignored
+The `Makefile` uses `BUNDLER_VERSION ?= 2.5.23` and the pattern `bundle _$(BUNDLER_VERSION)_`.
+When adding new targets, follow the existing pattern:
+
+```makefile
+.PHONY: new-target
+
+new-target: bootstrap  ## Short description for help output
+	$(BUNDLE) exec jekyll new-command
+```
+
+- All phony targets must be declared in `.PHONY`
+- Use tab indentation (not spaces) for recipe lines
+- The `help` target uses `@echo` — add matching echo lines for new targets
+
+---
+
+## Code Quality for This Project
+
+### Maintainability
+- Match the pattern of existing `_layouts/` files — Liquid logic is kept minimal in templates
+- Configuration belongs in `_config.yml` or front matter, not hardcoded in layouts
+- Reusable fragments go in `_includes/` with a guard condition (`{% if ... %}`) where optional
+
+### Accessibility
+- All `<img>` tags must have `alt` attributes — use descriptive text, not filenames
+- Heading hierarchy: `<h1>` is the page/post title; body content starts at `<h2>`
+- The navbar `<button>` includes `<span class="sr-only">Toggle navigation</span>` — preserve it
+- Colour contrast: follow `html-css-style-color-guide.instructions.md`
+
+### Security
+- No secrets, API keys, or credentials in any committed file
+- External scripts are loaded from Google Fonts and are already in the template — do not add
+  new third-party scripts without explicit instruction
+
+---
+
+## Git and Branch Conventions
+
+- **All changes** → short-lived branch, pull request into `main`
+- Run `make check` before opening the PR; the `Site` workflow runs the same checks
+- Pick post tags from `_data/tags.yml` (the build fails on unknown tags)
+- Commit message format: `type(scope): short description` (conventional commits)
+  - `docs(post): add post on session zero practices`
+  - `fix(layout): correct navbar collapse on subpages`
+  - `chore(deps): update Bundler to 2.5.24`
+- Never commit: `_site/`, `.jekyll-cache/`, `.jekyll-metadata`, `.bundle/`, `vendor/`
+- Always include the Co-authored-by trailer when Copilot authors a commit:
+  `Co-authored-by: Copilot <223556219+Copilot@users.noreply.github.com>`
+
+---
+
+## What NOT to Do
+
+- ❌ Do not use Bootstrap 4/5 classes — the site uses Bootstrap 3
+- ❌ Do not use `absolute_url` where `relative_url` is the established pattern
+- ❌ Do not create new `_sass/` partials for minor style tweaks
+- ❌ Do not add `date:` front matter — Jekyll infers the date from the filename
+- ❌ Do not use spaces in tags — always hyphenate (`game-design` not `game design`)
+- ❌ Do not commit `_site/` or `.jekyll-cache/` — they are gitignored
+- ❌ Do not invent facts about real game systems, publishers, or events
+- ❌ Do not use American English spellings in post content
+- ❌ Do not target `gh-pages` — it is the retired publishing branch

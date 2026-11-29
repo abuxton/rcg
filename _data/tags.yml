@@ -1,0 +1,71 @@
+# Canonical tag vocabulary for posts. Checked by scripts/check_posts.rb (make check, CI).
+# Add a tag here only when at least two posts are likely to share it.
+
+"Format (required, pick at least one)":
+  - ttrpg
+  - larp
+  - parlour-larp
+  - card-games
+"Craft":
+  - game-design
+  - adventure-design
+  - one-page-adventure
+  - game-mastering
+  - campaigns
+  - session-zero
+  - game-systems
+  - freeform
+  - play-by-mail
+  - mvp
+  - props
+  - safety
+  - airsoft
+"Writing and publishing":
+  - writing
+  - short-stories
+  - self-publishing
+  - drivethrurpg
+  - homebrewery
+  - kickstarter
+  - digital-books
+  - licensing
+"Technology":
+  - technology
+  - tools
+  - ai
+  - discord
+  - online-play
+  - trends
+"Genre":
+  - horror
+  - fantasy
+  - science-fiction
+  - cyberpunk
+  - noir
+"Systems, settings and publishers":
+  - dungeons-and-dragons
+  - ravenloft
+  - pathfinder
+  - dragonbane
+  - vaesen
+  - free-league
+  - call-of-cthulhu
+  - delta-green
+  - blades-in-the-dark
+  - shadowrun
+  - tales-from-the-loop
+  - 2000ad
+  - john-wick
+  - magic-the-gathering
+"Series":
+  - the-auction
+"Post type":
+  - review
+  - history
+  - retrospective
+  - inspiration
+  - film
+  - terminology
+"About the site":
+  - rcg
+  - ideation

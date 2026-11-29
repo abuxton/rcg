@@ -1,0 +1,54 @@
+---
+layout: default
+---
+{% assign hero_num = page.url | size | modulo: 6 | plus: 1 %}
+<header class="subpage-header" style="background-image: linear-gradient(rgba(34,34,34,0.55), rgba(34,34,34,0.55)), url('{{ '/img/portfolio/' | append: hero_num | append: '.jpg' | relative_url }}');">
+  <div class="header-content">
+    <div class="header-content-inner">
+      <h1>{{ page.title | escape }}</h1>
+      <hr>
+      <p>
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time>
+        {% if page.author %} · {{ page.author }}{% endif %}
+      </p>
+    </div>
+  </div>
+</header>
+
+<section class="page-section">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-10 col-lg-offset-1">
+        <article class="content-body" itemscope itemtype="http://schema.org/BlogPosting">
+          <header>
+            <p class="muted-meta">
+              <time datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">{{ page.date | date: "%b %-d, %Y" }}</time>
+              {% if page.author %} · <span itemprop="author">{{ page.author }}</span>{% endif %}
+            </p>
+            <hr class="primary">
+          </header>
+
+          <div itemprop="articleBody">
+            {{ content }}
+          </div>
+
+          {% if page.tags and page.tags.size > 0 %}
+            <hr class="primary">
+            <section aria-label="Post tags">
+              <h2>Tags</h2>
+              <p>
+                {% for tag in page.tags %}
+                  <a class="btn btn-default btn-sm" href="{{ '/tags/' | relative_url }}#tag-{{ tag | slugify }}">{{ tag | escape }}</a>
+                {% endfor %}
+              </p>
+            </section>
+          {% endif %}
+
+          {% if site.disqus.shortname %}
+            {% include disqus_comments.html %}
+          {% endif %}
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
