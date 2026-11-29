@@ -133,8 +133,11 @@ Canonical spellings to use instead of common variants:
 - `category` is always `posts` (singular key, unquoted) — it is part of the post URL:
   `/posts/YYYY/MM/DD/slug.html`. Posts published before categories were standardised carry
   an explicit `permalink:` to keep their original `/YYYY/MM/DD/slug.html` URL; never remove it
-- When linking to another post, use `{% post_url YYYY-MM-DD-slug %}` or copy the URL from the
-  built site; the URL uses the front-matter `date`, which can differ from the filename
+- When linking to another post, use Jekyll's `post_url` tag with the post's filename (minus
+  `.md`), or copy the URL from the built site; the URL uses the front-matter `date`, which can
+  differ from the filename
+- Never put live Liquid tags in repository docs such as this file: GitHub Pages renders
+  front-matter-less Markdown, so a Liquid example here can break the production build
 - `image.feature` is optional; leave blank if no hero image
 - `comments: false` is the site default
 
