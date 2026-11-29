@@ -3,7 +3,7 @@ layout: post
 title: "The Dwarven Auction: one page, one very busy hour"
 description: "A review of OR15 Publishing's compact auction-house adventure and the questions it leaves usefully unanswered."
 category: posts
-tags: [rpg, one-page-adventure, adventure-design, review, "the-auction", DnD]
+tags: ["ttrpg", "the-auction", "adventure-design", "dungeons-and-dragons", "one-page-adventure", "review"]
 image:
   feature:
   credit:

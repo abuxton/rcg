@@ -3,7 +3,7 @@ layout: post
 title: "Neo Noir Gaming"
 description: ""
 category: posts
-tags: [LRP, LARP,game-style,theme,film-noir,neo-noir,inspiration]
+tags: ["larp", "noir", "inspiration", "film", "game-design", "rcg"]
 image:
  feature:
  credit:

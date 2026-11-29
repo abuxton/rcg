@@ -3,7 +3,7 @@ layout: post
 title: "Minimal Viable Products"
 description: ""
 category: posts
-tags: mvp, production, quality
+tags: ["mvp", "game-design", "larp", "rcg"]
 image:
  feature:
  credit:

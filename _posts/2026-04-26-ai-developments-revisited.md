@@ -2,8 +2,9 @@
 layout: post
 title: "AI in TTRPGs - Two Years On, What Changed?"
 description: "Revisiting my 2024 thoughts on AI in tabletop gaming. What has actually changed, what arrived that I predicted, and a proper look at the tools, GitHub repos and platforms making waves in the TTRPG and D&D space."
-category:
-tags: ["TTRPG","AI","LLM","DnD","Avrae","GameMaster","GM","DM","tools","github","roleplay"]
+category: posts
+permalink: /2026/04/26/ai-developments-revisited.html
+tags: ["ttrpg", "ai", "tools", "game-mastering", "dungeons-and-dragons", "trends"]
 image:
  feature:
  credit:

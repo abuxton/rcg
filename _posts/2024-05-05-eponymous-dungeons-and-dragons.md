@@ -2,8 +2,9 @@
 layout: post
 title: "When Dungeons & Dragons Becomes the Generic Name"
 description: "A short thought on whether Dungeons & Dragons has become shorthand for all tabletop role-playing games."
-category:
-tags: ["dnd","dungeonsanddragons","TTRPG"]
+category: posts
+permalink: /2024/05/05/eponymous-dungeons-and-dragons.html
+tags: ["ttrpg", "dungeons-and-dragons", "game-systems"]
 image:
  feature:
  credit:

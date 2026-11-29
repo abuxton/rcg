@@ -87,8 +87,8 @@ share: true
 
 **Rules derived from codebase patterns:**
 - `layout` is always `post` for blog posts, `page` for static pages
-- `tags` is a JSON-style array of **quoted, lowercase, hyphenated** strings
-- `category` is `posts` or omitted — never capitalised or plural
+- `tags` is a JSON-style array of **quoted, lowercase, hyphenated** strings, chosen from the **Tag vocabulary** in `AGENTS.md`
+- `category` is always `posts` — never omitted, capitalised or plural (`categories:`); keep any existing `permalink:` on older posts, it preserves their original URL
 - `comments: false` and `share: true` are the site defaults — preserve them
 - `image.feature` is left blank unless a specific image path is provided
 - `description` is used for `<meta name="description">` — keep it under 160 characters

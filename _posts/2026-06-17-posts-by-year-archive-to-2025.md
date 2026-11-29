@@ -3,7 +3,7 @@ layout: post
 title: "Posts by Year: The Archive Up to 2024"
 description: "A structured index of all Red Circle Games posts from 2017 to 2025, organised by year with brief notes on each one."
 category: posts
-tags: ["index","archive","retrospective","rcg","TTRPG","l(a)rp","AI","writing","game-design"]
+tags: ["rcg", "retrospective"]
 image:
  feature:
  credit:
@@ -40,7 +40,7 @@ tech professional who has been running games for a long time and has things to s
 
 ---
 
-### [Scrivener]({{ '/2017/05/01/scrivener.html' | relative_url }})
+### [Scrivener]({{ '/posts/2017/05/01/scrivener.html' | relative_url }})
 
 *1 May 2017 · Tags: technology, writing, github, scrivener*
 
@@ -106,7 +106,7 @@ campaign management.
 
 ---
 
-### [LRP, LARP or to L(A)RP]({{ '/posts/2017/07/01/to-lrp-or-to-larp.html' | relative_url }})
+### [LRP, LARP or to L(A)RP]({{ '/posts/2017/07/09/to-lrp-or-to-larp.html' | relative_url }})
 
 *1 July 2017 · Tags: LRP, LARP, L(A)RP, glossary, terminology*
 
@@ -117,7 +117,7 @@ L(A)RP as a deliberate inclusive bracket rather than a correction.
 
 ---
 
-### [Suitable Props]({{ '/posts/2017/09/31/suitable-props.html' | relative_url }})
+### [Suitable Props]({{ '/posts/2017/09/30/suitable-props.html' | relative_url }})
 
 *30 September 2017 · Tags: LRP, LARP, L(A)RP, safety, props*
 

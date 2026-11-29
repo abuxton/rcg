@@ -2,8 +2,9 @@
 layout: post
 title: "One night in the star chamber"
 description: "Discussion of a game based on the historic organisation of the Star Chamber"
-category:
-tags: ['LaRP','star-chamber','pbm','rpg','game-design']
+category: posts
+permalink: /2017/11/11/one-night-in-the-star-chamber.html
+tags: ["larp", "play-by-mail", "freeform", "game-design", "tales-from-the-loop"]
 image:
  feature:
  credit:

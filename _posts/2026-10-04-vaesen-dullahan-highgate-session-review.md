@@ -3,7 +3,7 @@ layout: post
 title: "Review: A Dullahan, a Deadline, and a Night at Highgate"
 description: "How a low-preparation Vaesen mystery used folklore, research, and a visible deadline to turn a Dullahan's missing head into a tense night at Highgate Cemetery."
 category: posts
-tags: ["vaesen","free-league","ttrpg","rpg","folk-horror","mystery","session-review","game-mastering"]
+tags: ["ttrpg", "vaesen", "free-league", "horror", "game-mastering", "review"]
 image:
  feature:
  credit:

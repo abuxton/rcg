@@ -3,7 +3,7 @@ layout: post
 title: "Strontium Dog LARP: starting guidance"
 description: "Early design notes for turning Strontium Dog into an episodic L(A)RP format, with practical starting points for scope, structure and play style."
 category: posts
-tags: ["l(a)rp","strontium-dog","2000ad","game-design","filmsim","larp"]
+tags: ["larp", "2000ad", "science-fiction", "game-design"]
 image:
  feature:
  credit:

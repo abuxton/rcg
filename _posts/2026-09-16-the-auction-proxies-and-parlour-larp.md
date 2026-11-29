@@ -3,7 +3,7 @@ layout: post
 title: "The Auction by proxy: bids, secrets and a parlour L(A)RP"
 description: "Using an auction to introduce rival patrons, then taking the same idea into a small parlour L(A)RP."
 category: posts
-tags: ["l(a)rp", rpg, parlour-larp, game-design, auction, "the-auction", DnD]
+tags: ["ttrpg", "larp", "parlour-larp", "the-auction", "adventure-design", "dungeons-and-dragons"]
 image:
   feature:
   credit:
@@ -68,7 +68,7 @@ I would keep a first event small and make the boundaries explicit. Guests need
 to know whether the game permits physical contact, theft of props, private
 conversation, alcohol and any form of conflict. My default would be no physical
 combat, no real valuables in play and a simple way to pause or step out of a
-scene. A [Session Zero]({{ '/posts/2023/12/03/session-zero.html' | relative_url }})-style
+scene. A [Session Zero]({{ '/2023/12/03/session-zero.html' | relative_url }})-style
 briefing is just as useful for a one-evening L(A)RP as it is for a campaign.
 
 Costume and food are atmosphere, not entry requirements. A table of mock lots,

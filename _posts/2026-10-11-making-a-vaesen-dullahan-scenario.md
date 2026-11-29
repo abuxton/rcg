@@ -4,7 +4,7 @@ title: "Making a One-Page Vaesen Mystery from a Dullahan Session"
 description: "Researching the Dullahan, learning from Vaesen's published mystery structure, and turning a Highgate session into a standalone scenario."
 date: 2026-10-11
 category: posts
-tags: ["vaesen", "free-league", "ttrpg", "rpg", "folk-horror", "scenario-design", "game-mastering"]
+tags: ["ttrpg", "vaesen", "free-league", "horror", "adventure-design", "one-page-adventure", "game-mastering"]
 image:
  feature:
  credit:

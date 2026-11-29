@@ -4,7 +4,7 @@ title: "Ravenloft: Past — The Module, the Mist, and the Second Edition"
 description: "A retrospective on the original I6 Ravenloft module and the sprawling gothic horror
 setting that grew out of it during the second edition years."
 category: posts
-tags: ["ravenloft","dungeons-and-dragons","ttrpg","rpg","horror","gothic-horror","retrospective","review"]
+tags: ["ttrpg", "dungeons-and-dragons", "ravenloft", "horror", "history", "review"]
 image:
  feature:
  credit:

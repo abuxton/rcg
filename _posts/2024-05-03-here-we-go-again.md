@@ -2,8 +2,9 @@
 layout: post
 title: "Here we go again"
 description: "Another break another attempt to find momentum"
-category:
-tags: ["ideation","campaigns","ttrpg","thoughts"]
+category: posts
+permalink: /2024/05/03/here-we-go-again.html
+tags: ["rcg", "ideation", "ttrpg", "game-mastering", "game-systems", "dungeons-and-dragons", "dragonbane", "pathfinder"]
 image:
  feature:
  credit:

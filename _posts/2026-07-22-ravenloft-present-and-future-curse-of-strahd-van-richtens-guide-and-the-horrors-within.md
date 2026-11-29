@@ -4,7 +4,7 @@ title: "Ravenloft: Present and Future — Curse of Strahd, Van Richten's Guide, 
 description: "How 5th edition Dungeons & Dragons brought Ravenloft back, what Van Richten's Guide
 changed about the setting, and what the June 2026 release means for the Demiplane of Dread."
 category: posts
-tags: ["ravenloft","dungeons-and-dragons","ttrpg","rpg","horror","gothic-horror","review","5e","curse-of-strahd"]
+tags: ["ttrpg", "dungeons-and-dragons", "ravenloft", "horror", "history", "review"]
 image:
  feature:
  credit:

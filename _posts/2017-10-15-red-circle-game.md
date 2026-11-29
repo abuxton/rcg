@@ -3,8 +3,9 @@ layout: post
 title: "Red Circle Game"
 date:   2017-10-15 12:00:01 +0100
 description: "What is a red circle game"
-category:
-tags: ['LaRP','rcg','freeform']
+category: posts
+permalink: /2017/10/15/red-circle-game.html
+tags: ["larp", "rcg", "freeform", "game-design", "safety"]
 image:
  feature:
  credit:

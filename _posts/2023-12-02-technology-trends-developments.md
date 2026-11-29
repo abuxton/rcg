@@ -2,8 +2,9 @@
 layout: post
 title: "Technology, Trends and developments"
 description: "Software as a service, Artificial intelligence and Developments in gaming both playing and creation"
-category:
-tags: ["TTPRG","SaaS","AI","LLM","VTT","world-building","playing","GM","DM","development"]
+category: posts
+permalink: /2023/12/02/technology-trends-developments.html
+tags: ["ttrpg", "dungeons-and-dragons", "campaigns", "technology", "tools", "ai", "discord", "online-play", "trends"]
 image:
  feature:
  credit:

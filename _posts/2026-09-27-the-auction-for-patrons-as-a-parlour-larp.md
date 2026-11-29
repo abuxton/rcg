@@ -3,7 +3,7 @@ layout: post
 title: "The Auction for patrons as a parlour L(A)RP"
 description: "Turning established adventurers, contested lots and social consequences into a small, playable parlour L(A)RP."
 category: posts
-tags: ["l(a)rp", parlour-larp, game-design, auction, adventure-design, "the-auction", DnD]
+tags: ["larp", "parlour-larp", "the-auction", "adventure-design", "dungeons-and-dragons"]
 image:
   feature:
   credit:
@@ -130,7 +130,7 @@ separate the character who drove a hard bargain from the player who enjoyed
 the game.
 
 This is the same work I would do in a
-[Session Zero]({{ '/posts/2023/12/03/session-zero.html' | relative_url }}): establish
+[Session Zero]({{ '/2023/12/03/session-zero.html' | relative_url }}): establish
 the shared boundaries that make sharper fictional choices possible. The
 auction only needs a dressed room, clear props and good briefs. Its real
 scenery is the trust that lets players risk status without risking one another.

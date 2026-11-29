@@ -3,7 +3,7 @@ layout: post
 title: "From drafts to issues"
 description: "A quick follow-up on moving draft ideas into tracked GitHub issues."
 category: posts
-tags: ["rpg","l(a)rp","writing","planning"]
+tags: ["rcg", "ideation", "writing", "larp", "ttrpg"]
 image:
  feature:
  credit:

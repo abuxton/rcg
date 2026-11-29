@@ -2,8 +2,9 @@
 layout: post
 title: "Play by mail"
 description: "A post discussing the use of play by mail, not email but snail mail"
-category:
-tags: ['rpg','play-by-mail','tales-from-the-loop','game-design']
+category: posts
+permalink: /2017/11/10/play-by-mail.html
+tags: ["ttrpg", "play-by-mail", "tales-from-the-loop", "game-design"]
 image:
  feature:
  credit:

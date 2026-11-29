@@ -3,7 +3,7 @@ layout: post
 title: "Restarting a Weekly TTRPG Campaign"
 description: "Choosing a fresh campaign, rebuilding a regular table, and using Discord and AI carefully to make the weekly game sustainable."
 category: posts
-tags: ["TTRPG","campaigns","GM","discord","AI","blades-in-the-dark","dragonbane","dnd","one-shots"]
+tags: ["ttrpg", "campaigns", "session-zero", "game-mastering", "game-systems", "discord", "ai", "blades-in-the-dark", "dragonbane", "dungeons-and-dragons"]
 image:
  feature:
  credit:
@@ -102,7 +102,7 @@ format deserve another arc rather than treating a pause as a failure.
 ## Discord as a campaign noticeboard
 
 I have written before about
-[Discord channels for tabletop gaming](https://redcirclegames.co.uk/2024/01/10/discord-for-tabletop-gaming.html).
+[Discord channels for tabletop gaming](https://redcirclegames.co.uk/posts/2024/01/10/discord-for-tabletop-gaming.html).
 For this restart I want to resist building a cathedral of empty channels.
 Discord's text and voice tools are useful, as its own
 [beginner's guide](https://support.discord.com/hc/en-us/articles/360045138571-Beginner-s-Guide-to-Discord)

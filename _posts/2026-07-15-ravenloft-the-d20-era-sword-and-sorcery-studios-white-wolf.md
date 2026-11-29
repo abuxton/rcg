@@ -4,7 +4,7 @@ title: "Ravenloft: The d20 Era — Sword and Sorcery Studios, White Wolf, and th
 description: "How Ravenloft survived the 3rd edition transition under Sword and Sorcery Studios,
 what the White Wolf collaboration brought to the setting, and why 4th edition left a gap."
 category: posts
-tags: ["ravenloft","dungeons-and-dragons","ttrpg","rpg","horror","gothic-horror","retrospective","review","white-wolf","vampire-the-masquerade"]
+tags: ["ttrpg", "dungeons-and-dragons", "ravenloft", "horror", "history", "review"]
 image:
  feature:
  credit:

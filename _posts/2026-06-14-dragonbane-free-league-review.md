@@ -3,7 +3,7 @@ layout: post
 title: "Review: Dragonbane as a lighter replacement for Dungeons & Dragons"
 description: "Why Dragonbane feels like a lighter, cleaner fantasy RPG for D&D groups who still want danger, adventure, and memorable characters."
 category: posts
-tags: ["dragonbane","free-league","ttrpg","dungeons-and-dragons","fantasy","review"]
+tags: ["ttrpg", "dragonbane", "free-league", "dungeons-and-dragons", "game-systems", "fantasy", "review"]
 image:
  feature:
  credit:

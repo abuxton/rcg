@@ -3,7 +3,7 @@ layout: post
 title: "Bad Company L(A)RP: a short, brutal recruitment"
 description: "Design notes for a small, high-casualty Bad Company-inspired L(A)RP."
 category: posts
-tags: ["l(a)rp", "bad-company", "2000ad", "game-design", "airsoft", "laser-tag"]
+tags: ["larp", "2000ad", "science-fiction", "game-design", "airsoft"]
 image:
   feature:
   credit:

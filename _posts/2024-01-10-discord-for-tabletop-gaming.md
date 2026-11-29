@@ -3,7 +3,7 @@ layout: post
 title: "Discord Channels for Tabletop Gaming"
 description: "How to use Discord to host the social heart of your tabletop campaign — channels, roles, access controls, and community building."
 category: posts
-tags: ["TTRPG","discord","GM","DM","D&D","community","tools","online-gaming"]
+tags: ["ttrpg", "discord", "tools", "online-play", "game-mastering", "campaigns"]
 image:
  feature:
  credit:

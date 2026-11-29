@@ -3,7 +3,7 @@ layout: post
 title: "The Auction player primer: not quite ready for DriveThruRPG"
 description: "Why the Auction player primer is staying a work in progress, and what human writing, review and artwork still need to add."
 category: posts
-tags: ["rpg", "l(a)rp", "parlour-larp", "game-design", "the-auction", "drivethrurpg", "homebrewery"]
+tags: ["ttrpg", "larp", "parlour-larp", "the-auction", "homebrewery", "drivethrurpg", "self-publishing"]
 image:
   feature:
   credit:

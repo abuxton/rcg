@@ -3,7 +3,7 @@ layout: post
 title: "From Kitchen Table to Constructed: The Evolution of Magic: The Gathering"
 description: "A summary, review, and discussion of how Magic: The Gathering's design and formats evolved from casual kitchen-table play into today's competitive format landscape, and why I still miss Revised Edition."
 category: posts
-tags: ["magic-the-gathering","game-design","card-games","formats","review","game-development-practices"]
+tags: ["card-games", "magic-the-gathering", "game-design", "history"]
 image:
  feature:
  credit:

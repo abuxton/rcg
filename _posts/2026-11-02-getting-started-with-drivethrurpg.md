@@ -3,7 +3,7 @@ layout: post
 title: "Could I Put This on DriveThruRPG?"
 description: "My first look at turning an original RPG scenario into a DriveThruRPG listing, and the permissions I need to check first."
 category: posts
-tags: ["drivethrurpg","self-publishing","ttrpg","rpg","vaesen","scenario-design"]
+tags: ["ttrpg", "drivethrurpg", "self-publishing", "digital-books", "vaesen", "adventure-design"]
 image:
  feature:
  credit:

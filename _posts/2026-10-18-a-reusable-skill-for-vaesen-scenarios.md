@@ -3,7 +3,7 @@ layout: post
 title: "A Reusable Skill for Writing Vaesen Scenarios"
 description: "Turning a one-page Dullahan mystery into a downloadable authoring skill, with notes on layout, artwork and rights."
 category: posts
-tags: ["vaesen", "free-league", "ttrpg", "rpg", "scenario-design", "game-mastering", "ai-tools"]
+tags: ["ttrpg", "vaesen", "free-league", "adventure-design", "ai", "tools"]
 image:
  feature:
  credit:

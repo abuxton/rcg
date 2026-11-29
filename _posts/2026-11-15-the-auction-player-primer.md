@@ -3,7 +3,7 @@ layout: post
 title: "The Auction: a player primer for the evening"
 description: "Making a spoiler-free auction player primer with Homebrewery, from Markdown draft to shareable layout."
 category: posts
-tags: ["rpg", "l(a)rp", "parlour-larp", "game-design", "the-auction"]
+tags: ["ttrpg", "larp", "parlour-larp", "the-auction", "adventure-design", "homebrewery", "self-publishing"]
 image:
   feature:
   credit:

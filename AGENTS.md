@@ -81,7 +81,7 @@ layout: post
 title: "Your Post Title"
 description: "One or two sentence summary."
 category: posts
-tags: [rpg, larp, game-design]   # lowercase, hyphenated
+tags: ["ttrpg", "game-design"]   # quoted, lowercase, hyphenated; see Tag vocabulary
 image:
   feature:
   credit:
@@ -92,6 +92,49 @@ share: true
 ```
 
 - `tags` must be lowercase and hyphenated (e.g. `game-design`, not `Game Design`)
+- Pick tags from the **Tag vocabulary** below; only add a new tag when a second post is likely to share it
+
+### Tag vocabulary
+
+Tags drive the [/tags/](https://redcirclegames.co.uk/tags/) page, which groups posts by
+`slugify`-ed tag name. Spelling variants (`LARP`, `LaRP`, `larp`) collapse to the same anchor
+and break the page, so every post must use the canonical spellings below.
+
+Every post gets **one format tag**, then **one or more subject tags**, plus any
+system/setting or series tag that applies. Aim for 3–8 tags.
+
+| Group | Tags |
+|-------|------|
+| Format (required, pick at least one) | `ttrpg`, `larp`, `parlour-larp`, `card-games` |
+| Craft | `game-design`, `adventure-design`, `one-page-adventure`, `game-mastering`, `campaigns`, `session-zero`, `game-systems`, `freeform`, `play-by-mail`, `mvp`, `props`, `safety`, `airsoft` |
+| Writing and publishing | `writing`, `short-stories`, `self-publishing`, `drivethrurpg`, `homebrewery`, `kickstarter`, `digital-books`, `licensing` |
+| Technology | `technology`, `tools`, `ai`, `discord`, `online-play`, `trends` |
+| Genre | `horror`, `fantasy`, `science-fiction`, `cyberpunk`, `noir` |
+| Systems, settings and publishers | `dungeons-and-dragons`, `ravenloft`, `pathfinder`, `dragonbane`, `vaesen`, `free-league`, `call-of-cthulhu`, `delta-green`, `blades-in-the-dark`, `shadowrun`, `tales-from-the-loop`, `2000ad`, `john-wick`, `magic-the-gathering` |
+| Series | `the-auction` |
+| Post type | `review`, `history`, `retrospective`, `inspiration`, `film`, `terminology` |
+| About the site | `rcg`, `ideation` |
+
+Canonical spellings to use instead of common variants:
+
+- `ttrpg` — not `rpg`, `RPG`, `TTRPG`, `TTPRG`
+- `larp` — not `LRP`, `LARP`, `LaRP`, `l(a)rp` (keep L(A)RP in prose; parentheses make poor anchors)
+- `dungeons-and-dragons` — not `dnd`, `DnD`, `D&D`, `5e`, `dungeonsanddragons`
+- `game-mastering` — not `GM`, `DM`, `GameMaster`
+- `ai` — not `AI`, `LLM`, `agents`, `ai-tools`, `bots`
+- `adventure-design` — not `scenario-design`, `campaign-design`
+- `self-publishing` — not `publishing`, `crowdfunding`
+- `horror` — not `gothic-horror`, `folk-horror`
+- `review` — not `session-review`
+- `session-zero` — not `session0`, `intro`
+- `play-by-mail` — not `pbm`
+- Tags must be a YAML list. A bare string such as `tags: a, b, c` is split on whitespace by
+  Jekyll and produces broken tags like `a,`
+- `category` is always `posts` (singular key, unquoted) — it is part of the post URL:
+  `/posts/YYYY/MM/DD/slug.html`. Posts published before categories were standardised carry
+  an explicit `permalink:` to keep their original `/YYYY/MM/DD/slug.html` URL; never remove it
+- When linking to another post, use `{% post_url YYYY-MM-DD-slug %}` or copy the URL from the
+  built site; the URL uses the front-matter `date`, which can differ from the filename
 - `image.feature` is optional; leave blank if no hero image
 - `comments: false` is the site default
 

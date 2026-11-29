@@ -2,8 +2,9 @@
 layout: post
 title: "Things on my mind! "
 description: "A post about past and future thoughts, and posts exposing my drafts folder for accountability"
-category:
-tags: []
+category: posts
+permalink: /2024/05/10/things-on-my-mind.html
+tags: ["rcg", "ideation", "larp", "ttrpg", "technology"]
 image:
  feature:
  credit:

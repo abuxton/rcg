@@ -2,8 +2,9 @@
 layout: post
 title: "Inspiration"
 description: ""
-category:
-tags: [film,music,movies,books,inspiration]
+category: posts
+permalink: /2017/05/16/inspiration.html
+tags: ["inspiration", "film", "larp"]
 image:
  feature:
  credit:

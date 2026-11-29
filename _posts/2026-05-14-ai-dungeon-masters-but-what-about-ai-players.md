@@ -3,7 +3,7 @@ layout: post
 title: "AI Dungeon Masters — But What About AI Players?"
 description: "The AI GM space has exploded, but I found myself solving a different problem entirely — what happens when the human at the table is the Dungeon Master and the party are all AI agents?"
 category: posts
-tags: ["TTRPG","AI","LLM","DnD","GameMaster","GM","DM","agents","solo","tools","github"]
+tags: ["ttrpg", "ai", "tools", "game-mastering", "dungeons-and-dragons"]
 image:
  feature:
  credit:

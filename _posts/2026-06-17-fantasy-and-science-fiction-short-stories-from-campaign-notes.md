@@ -3,7 +3,7 @@ layout: post
 title: "Fantasy and Science Fiction Short Stories from Campaign Notes"
 description: "How I turn campaign notes into short fiction, use self-publishing as an idea of a testing ground, and open new games with short story hooks."
 category: posts
-tags: ["rpg","ttrpg","l(a)rp","writing","fantasy","science-fiction","self-publishing","campaign-design","short-story-notes"]
+tags: ["writing", "short-stories", "fantasy", "science-fiction", "self-publishing", "campaigns", "ttrpg", "larp"]
 image:
  feature:
  credit:

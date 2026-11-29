@@ -3,7 +3,7 @@ layout: post
 title: "Kickstarter, TTRPGs, and the Art of Pledging Before Breakfast"
 description: "What Kickstarter has done for tabletop roleplaying games, seen through the campaigns I have backed and the things I have learned as a player, GM, and hopeful publisher."
 category: posts
-tags: ["kickstarter","ttrpg","rpg","game-development","crowdfunding","publishing"]
+tags: ["ttrpg", "kickstarter", "self-publishing", "game-design", "mvp", "dragonbane", "free-league"]
 image:
  feature:
  credit:
