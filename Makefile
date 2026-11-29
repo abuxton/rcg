@@ -31,7 +31,7 @@ clean:
 
 check: build
 	ruby scripts/check_posts.rb
-	@command -v htmlproofer >/dev/null || gem install --no-document html-proofer -v '~> 5.0'
-	htmlproofer _site --disable-external --checks Links,Images,Scripts --ignore-urls '/^https?:/'
+	# gem exec installs html-proofer on first use and runs it without needing it on PATH
+	gem exec -g html-proofer -v '~> 5.0' htmlproofer _site --disable-external --checks Links,Images,Scripts --ignore-urls '/^https?:/'
 
 test: check
