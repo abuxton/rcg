@@ -204,3 +204,4 @@ Check for:
 - The `permalink` in `glossary.md` and `about.md` is explicitly set — don't change it without updating cross-links
 - September 31 does not exist — `_posts/2017-09-31-suitable-props.md` uses a non-calendar date intentionally (historical post, leave as-is)
 - Tags with spaces will break tag pages — always use hyphens
+- Every page carries `<meta http-equiv="X-Clacks-Overhead" content="GNU Terry Pratchett">` from `_layouts/default.html` ([why](https://xclacksoverhead.org/home/about)). New layouts must use `layout: default` (or a layout built on it) so the clacks keep running; do not remove the tag
