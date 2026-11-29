@@ -3,7 +3,7 @@ layout: post
 title: "Suitable Props"
 date:   2017-09-30 12:00:01 +0100
 description: "Suitable Props for LaRP, and the discussion"
-categories: posts
+category: posts
 tags: ["larp", "props", "safety", "john-wick"]
 image:
  feature:

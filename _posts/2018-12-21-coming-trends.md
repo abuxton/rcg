@@ -2,7 +2,8 @@
 layout: post
 title: "Coming Trends"
 description: "Discussion of changes in LaRP and what may come"
-category:
+category: posts
+permalink: /2018/12/21/coming-trends.html
 tags: ["larp", "technology", "trends"]
 image:
  feature:

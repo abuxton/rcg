@@ -2,7 +2,8 @@
 layout: post
 title: "Web Hosting Platforms"
 description: "Dicscussion of using web hosting and social media for gaming and L(a)rp "
-category:
+category: posts
+permalink: /2017/06/24/web-hosting.html
 tags: ["technology", "tools", "larp"]
 image:
  feature:

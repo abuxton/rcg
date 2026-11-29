@@ -2,7 +2,8 @@
 layout: post
 title: "DO Owlbears Shit in the woods?"
 description: "A discussion on the sliding scale of encounters in Table top roleplaying games. What makes an encounter, when does a combat encounter become one of the other pillars of the game and is it any less valid for player agency and development."
-category:
+category: posts
+permalink: /2024/05/08/do-owlbears-shit-in-the-woods.html
 tags: ["ttrpg", "dungeons-and-dragons", "game-mastering", "adventure-design"]
 image:
  feature:

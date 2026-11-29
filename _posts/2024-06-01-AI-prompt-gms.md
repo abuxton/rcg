@@ -2,7 +2,8 @@
 layout: post
 title: "AI Assistants and Gaming"
 description: "Using AI and LLMS to help facilitate online gaming and even physical TTRPG or LARP"
-category:
+category: posts
+permalink: /2024/06/01/AI-prompt-gms.html
 tags: ["ttrpg", "larp", "ai", "tools", "discord", "game-mastering"]
 image:
  feature:

@@ -2,7 +2,7 @@
 layout: post
 title:  "Welcome to Red Circle Games!"
 date:   2017-04-30 19:59:45 +0100
-categories: posts
+category: posts
 tags: ["rcg", "ttrpg", "larp", "technology"]
 ---
 

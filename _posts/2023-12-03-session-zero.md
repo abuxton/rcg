@@ -2,7 +2,8 @@
 layout: post
 title: "What is Session Zero"
 description: "An introduction to the concept of Session Zero. So an introduction to the introduction!"
-category:
+category: posts
+permalink: /2023/12/03/session-zero.html
 tags: ["ttrpg", "session-zero", "game-mastering", "campaigns"]
 image:
  feature:

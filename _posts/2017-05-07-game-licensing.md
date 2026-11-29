@@ -2,7 +2,7 @@
 layout: post
 title: "Game Licensing "
 description: ""
-category: "posts"
+category: posts
 tags: ["licensing", "larp", "ttrpg"]
 image:
  feature:

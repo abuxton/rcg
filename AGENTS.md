@@ -130,6 +130,11 @@ Canonical spellings to use instead of common variants:
 - `play-by-mail` — not `pbm`
 - Tags must be a YAML list. A bare string such as `tags: a, b, c` is split on whitespace by
   Jekyll and produces broken tags like `a,`
+- `category` is always `posts` (singular key, unquoted) — it is part of the post URL:
+  `/posts/YYYY/MM/DD/slug.html`. Posts published before categories were standardised carry
+  an explicit `permalink:` to keep their original `/YYYY/MM/DD/slug.html` URL; never remove it
+- When linking to another post, use `{% post_url YYYY-MM-DD-slug %}` or copy the URL from the
+  built site; the URL uses the front-matter `date`, which can differ from the filename
 - `image.feature` is optional; leave blank if no hero image
 - `comments: false` is the site default
 
