@@ -91,6 +91,18 @@
             {% endif %}
             <li><a href="https://github.com/abuxton/rcg" title="Go to repository">GitHub</a></li>
           </ul>
+          <form id="site-search" class="navbar-form navbar-right site-search" role="search"
+                action="{{ '/search/' | relative_url }}" method="get"
+                data-index="{{ '/search.json' | relative_url }}">
+            <label for="site-search-input" class="sr-only">Search posts</label>
+            <div class="site-search-field">
+              <i class="fa fa-search" aria-hidden="true"></i>
+              <input type="search" id="site-search-input" name="q" class="form-control"
+                     placeholder="Search posts" autocomplete="off"
+                     aria-controls="site-search-results" aria-expanded="false">
+            </div>
+            <div id="site-search-results" class="site-search-results" hidden></div>
+          </form>
         </div>
       </div>
     </nav>
@@ -103,5 +115,6 @@
     <script src="{{ '/js/jquery.fittext.js' | relative_url }}"></script>
     <script src="{{ '/js/wow.min.js' | relative_url }}"></script>
     <script src="{{ '/js/creative.js' | relative_url }}"></script>
+    <script src="{{ '/js/search.js' | relative_url }}"></script>
   </body>
 </html>

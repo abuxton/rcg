@@ -348,3 +348,104 @@ img::-moz-selection {
 body {
     -webkit-tap-highlight-color: $theme-dark;
 }
+
+// Navbar search
+
+.site-search {
+    position: relative;
+    border: 0;
+    box-shadow: none;
+    .site-search-field {
+        position: relative;
+        > .fa {
+            position: absolute;
+            left: 10px;
+            top: 50%;
+            margin-top: -7px;
+            color: #999;
+            pointer-events: none;
+        }
+    }
+    .form-control {
+        width: 100%;
+        padding-left: 30px;
+        border-radius: 300px;
+        @include sans-serif-font;
+        font-size: 13px;
+    }
+    @media (min-width: 768px) {
+        margin-right: 0;
+        .form-control {
+            width: 180px;
+            @include transition-all;
+            &:focus {
+                width: 240px;
+            }
+        }
+    }
+}
+
+.site-search-results {
+    // Inline in the collapsed mobile menu (which clips overflow); a dropdown on desktop.
+    position: static;
+    margin-top: 6px;
+    background: white;
+    border: 1px solid rgba($theme-dark, .15);
+    border-radius: 4px;
+    box-shadow: 0 6px 18px rgba($theme-dark, .2);
+    text-align: left;
+    overflow: hidden;
+    @media (min-width: 768px) {
+        position: absolute;
+        z-index: 1050;
+        right: 0;
+        width: 340px;
+    }
+    a {
+        display: block;
+        padding: 8px 12px;
+        color: $theme-dark;
+        border-bottom: 1px solid #eee;
+        @include sans-serif-font;
+        strong {
+            display: block;
+            font-size: 14px;
+        }
+        span {
+            font-size: 12px;
+            color: #777;
+        }
+        &:hover,
+        &:focus,
+        &.active {
+            background: #f7f7f7;
+            color: $theme-primary;
+            text-decoration: none;
+            outline: none;
+        }
+    }
+    .site-search-all {
+        border-bottom: 0;
+        font-size: 13px;
+        font-weight: 700;
+        color: $theme-primary;
+    }
+    .site-search-empty {
+        margin: 0;
+        padding: 10px 12px;
+        font-size: 13px;
+        color: #777;
+    }
+}
+
+.site-search-page-form {
+    margin-bottom: 1.5em;
+}
+
+// Let the open mobile menu use the screen height so search results are not
+// squeezed into Bootstrap's 340px scroll box.
+@media (max-width: 767px) {
+    .navbar-fixed-top .navbar-collapse {
+        max-height: calc(100vh - 51px);
+    }
+}

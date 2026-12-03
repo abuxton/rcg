@@ -180,6 +180,7 @@ Canonical spellings to use instead of common variants:
 - **`_sass/`** — stylesheet source files
 - **`assets/`**, **`css/`**, **`js/`**, **`fonts/`**, **`font-awesome/`** — static assets
 - **`glossary.md`** — glossary page at `/glossary/` — update when adding new terminology
+- **Search** — `search.json` builds a post index that `js/search.js` reads for the navbar search box and the `/search/` page (`search.html`); posts are indexed automatically
 - **`CNAME`** — custom domain (`www.redcirclegames.co.uk`) — do not modify
 
 ---

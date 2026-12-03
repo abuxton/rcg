@@ -1,0 +1,22 @@
+---
+layout: page
+title: "Search"
+description: "Search Red Circle Games posts by title, tag or content."
+permalink: /search/
+---
+<form class="site-search-page-form" action="{{ '/search/' | relative_url }}" method="get" role="search">
+  <label for="search-page-input" class="sr-only">Search posts</label>
+  <div class="input-group">
+    <input type="search" id="search-page-input" name="q" class="form-control" placeholder="Search posts…" autocomplete="off">
+    <span class="input-group-btn">
+      <button class="btn btn-primary" type="submit"><i class="fa fa-search" aria-hidden="true"></i> Search</button>
+    </span>
+  </div>
+</form>
+
+<p id="search-page-status" class="muted-meta" aria-live="polite"></p>
+<div id="search-page-results"></div>
+
+<noscript>
+  <p>Search needs JavaScript. You can still <a href="{{ '/tags/' | relative_url }}">browse posts by tag</a>.</p>
+</noscript>
