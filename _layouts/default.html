@@ -83,7 +83,7 @@
         </div>
 
         <div class="collapse navbar-collapse" id="rcg-navbar">
-          <ul class="nav navbar-nav navbar-right">
+          <ul class="nav navbar-nav">
             <li><a href="{{ '/' | relative_url }}">Home</a></li>
             <li><a href="{{ '/about/' | relative_url }}">About</a></li>
             <li><a href="{{ '/glossary/' | relative_url }}">Glossary</a></li>
@@ -94,9 +94,9 @@
               <li><a href="{{ '/#posts' | relative_url }}">Posts</a></li>
               <li><a href="{{ '/#contact' | relative_url }}">Contact</a></li>
             {% endif %}
-            <li><a href="https://github.com/abuxton/rcg" title="Go to repository">GitHub</a></li>
+            <li><a class="nav-icon" href="https://github.com/abuxton/rcg" title="Red Circle Games on GitHub"><i class="fa fa-github fa-lg" aria-hidden="true"></i><span class="sr-only">GitHub</span></a></li>
           </ul>
-          <form id="site-search" class="navbar-form navbar-right site-search" role="search"
+          <form id="site-search" class="navbar-form site-search" role="search"
                 action="{{ '/search/' | relative_url }}" method="get"
                 data-index="{{ '/search.json' | relative_url }}">
             <label for="site-search-input" class="sr-only">Search posts</label>

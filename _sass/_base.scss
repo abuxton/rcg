@@ -349,6 +349,22 @@ body {
     -webkit-tap-highlight-color: $theme-dark;
 }
 
+// Navbar layout: links, then search at the far right, in source order.
+// (Floating both right reversed them and left the search box mid-bar.)
+@media (min-width: 768px) {
+    .navbar-collapse.collapse#rcg-navbar {
+        display: flex !important;
+        justify-content: flex-end;
+        align-items: center;
+    }
+}
+
+.navbar-default .nav > li > a.nav-icon .fa {
+    font-size: 18px;
+    line-height: 13px;
+    vertical-align: -2px;
+}
+
 // Navbar search
 
 .site-search {
@@ -374,7 +390,8 @@ body {
         font-size: 13px;
     }
     @media (min-width: 768px) {
-        margin-right: 0;
+        margin-right: -15px;
+        padding-right: 15px;
         .form-control {
             width: 180px;
             @include transition-all;
@@ -398,7 +415,7 @@ body {
     @media (min-width: 768px) {
         position: absolute;
         z-index: 1050;
-        right: 0;
+        right: 15px;
         width: 340px;
     }
     a {
