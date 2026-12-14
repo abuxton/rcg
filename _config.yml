@@ -18,17 +18,27 @@ email: tbc@redcirclegames.co.uk
 description: > # this means to ignore newlines until "baseurl:"
   Home to the musings of my mind on idea's for Role Playing and Live Action Role Playing games (RPG, LRP, LARP, L(A)RP). An attempt to wrap some of my thinkings in development practices to collect and manage them constructively.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://www.redcirclegames.co.uk" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://redcirclegames.co.uk" # the base hostname & protocol for your site, e.g. http://example.com
 #twitter_username:
 #github_username:
+
+# Author and profile links: jekyll-seo-tag adds these to each page's
+# JSON-LD so search and AI answer engines can tie posts to a person.
+author:
+  name: Adam Buxton
+  url: https://github.com/abuxton
+social:
+  name: Adam Buxton
+  links:
+    - https://github.com/abuxton
 
 
 # Build settings
 markdown: kramdown
-gems:
-  - jekyll-feed
 plugins:
   - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
 exclude:
   - Gemfile
   - Gemfile.lock
