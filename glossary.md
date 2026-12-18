@@ -41,6 +41,7 @@ it. For anything not covered here, see [Further reading](#further-reading).
 | Referee | Ref | In L(A)RP, a member of the game team who adjudicates rules and effects during play. |
 | Rules As Written / Rule of Cool | RAW / RoC | Running the rules exactly as printed, versus bending them when it makes a better moment at the table. |
 | Session zero | | A first session spent agreeing expectations, tone, safety and characters before play begins. See [What is session zero]({% post_url 2023-12-03-session-zero %}). |
+| Starter set / Beginner box | | A boxed introduction to one game: cut-down rules, a short adventure, pre-generated characters, maps and dice. A free PDF version is usually called a *quickstart*. |
 | System Reference Document | SRD | The freely published core rules of a game, which others may use under its licence. |
 | Tabletop Role Playing Game | TTRPG (RPG) | A role-playing game played around a table, physical or virtual, with rules, dice and a GM. |
 | Theatre of the mind | | Running a tabletop scene through description alone, without maps or miniatures. |
