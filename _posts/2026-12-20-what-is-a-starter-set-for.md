@@ -311,6 +311,45 @@ learn more about a game's design from its starter set than from its core
 rulebook, because the starter shows you what the designers were willing to
 lose.
 
+## How to actually learn a game from the box
+
+Here is the bit of advice I would give anybody holding a starter set, whatever
+logo is on the front. It is not clever. It is mostly repetition, which is how
+I learn anything, as my long-suffering maths teachers could confirm.
+
+1. **Read it twice.** Once for the fun of it, because you will skim anyway
+   and there is no point pretending otherwise. Then once properly, with the
+   rules booklet open next to the adventure, so you can see which rule each
+   scene is quietly trying to teach you.
+2. **Play it solo.** Take the pre-generated characters and push them through
+   the adventure on your own, rolling the dice and making the choices. It
+   feels a bit daft talking to yourself at the kitchen table, but you will
+   find the awkward rules, the clue nobody will spot and the fight that goes
+   on far too long, all without an audience. If the box has a proper solo
+   adventure, like the Call of Cthulhu one, so much the better.
+3. **Play it with your table, using the pregens.** Now run it for real, with
+   the characters exactly as they come in the box. Resist the urge to tinker.
+   The pre-generated characters were built to show off the rules, and the
+   adventure was written with them in mind, so let them do their job.
+4. **About halfway through, stop.** Put the adventure down and look at
+   character creation together, either from the core book or from the free
+   rules if the box leaves it out. Talk about why the pregens look the way
+   they do, then let everyone make their own character.
+5. **Play it through again.** Same adventure, new characters. You will be
+   surprised how different it feels when the players own the people at the
+   table, and how much easier it is to run the second time round.
+
+Doing it this way means you learn the game from both sides of the screen. You
+see it as the Game Master, reading and running it, and as a player, sitting in
+someone else's shoes and then in your own. It also makes learning the game
+something the table does *together*, rather than one person (usually me)
+disappearing for a fortnight with a rulebook and coming back slightly feral.
+
+None of that depends on how good the box is. A thin starter set with one
+scenario gets a great deal more useful when you play it three times. It is
+the same principle as the MVP: learn from the small thing, more than once,
+before you buy the big thing.
+
 ## What I would put in one
 
 If I were designing one, and given my track record with finishing things I
