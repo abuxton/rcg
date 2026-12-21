@@ -24,7 +24,7 @@ Red Circle Games has been running since 2017. It covers:
 - **Development practice applied to games** — versioning, MVPs, iteration, and product thinking
   borrowed from software and applied to game design
 
-Posts are written in a first-person, informal but thoughtful voice. British English throughout.
+Posts are written in a first-person, informal but thoughtful voice, with light, slightly self-deprecating humour. Northern, British English throughout.
 
 ## Repository Structure
 
