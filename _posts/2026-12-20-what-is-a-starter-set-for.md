@@ -393,3 +393,5 @@ starter set has to do that, but it is not a bad thing to aim for.
 - [Starter Set: Heroes of the Borderlands](https://wpn.wizards.com/en/news/fast-fun-and-ready-to-play-starter-set-heroes-of-the-borderlands) — Wizards Play Network
 - [Stranger Things Dungeons & Dragons Starter Set](https://tabletopgaming.co.uk/news/dungeons-dragons-stranger-things-starter-set-includes-the-campaign) — Tabletop Gaming
 - [Lynnvander Studios announces Munchkin 5.5E RPG](https://www.tribality.com/2026/09/10/lynnvander-studios-announces-munchkin-5-5e-rpg-based-on-the-card-game/) — Tribality
+
+> 🤖 **AI co-author:** [Claude Code](https://claude.com/claude-code)
