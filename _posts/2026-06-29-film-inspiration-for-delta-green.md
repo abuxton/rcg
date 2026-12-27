@@ -66,7 +66,7 @@ For Delta Green purposes, the useful thing about *The Bunker* is its focus on wh
 
 [Dog Soldiers](https://www.rottentomatoes.com/m/dog_soldiers) is the best film on this list by some margin, and also the most technically optimistic — in the sense that the characters are genuinely competent and fight back effectively, even if it does not save them.
 
-A British special forces unit on a training exercise in the Scottish Highlands encounters werewolves. That synopsis makes it sound lighter than it is. The film takes its soldiers seriously: they communicate, they adapt, they maintain unit cohesion under extreme pressure. What they cannot do is win, because the math does not work out.
+A British special forces unit on a training exercise in the Scottish Highlands encounters werewolves. That synopsis makes it sound lighter than it is. The film takes its soldiers seriously: they communicate, they adapt, they maintain unit cohesion under extreme pressure. What they cannot do is win, because the maths does not work out.
 
 That tension — competence meeting an impossible situation — is the core of Delta Green. Your agents are not amateurs. They are trained, experienced people. They still probably lose.
 
@@ -82,7 +82,7 @@ It is the most direct analogue on this list to an actual Delta Green scenario. T
 
 ## What They Share
 
-These films were made across four decades, in multiple countries, with wildly different budgets and intentions. What connects them is structural:
+These films were made across three decades, in multiple countries, with wildly different budgets and intentions. What connects them is structural:
 
 **Small cast.** None of these films have large ensemble casts. They focus on a small group — a unit, a team, a handful of survivors — which creates the intimacy and pressure that horror requires. Delta Green scenarios work the same way. The cell is small. Everyone in the room matters.
 

@@ -192,6 +192,9 @@ Presentation, accessibility and permission are separate jobs; a handsome
 PDF can still fail any of them. I plan to put this workflow to a more
 practical test in a future player-primer tutorial.
 
+*Update, 27 December 2026:* I did, in [the Auction player primer]({% post_url 2026-11-15-the-auction-player-primer %}), and then
+decided [it was not ready yet]({% post_url 2026-11-22-the-auction-player-primer-not-ready %}).
+
 ## Familiar is not official
 
 The attraction of this style is obvious, but it creates a responsibility.

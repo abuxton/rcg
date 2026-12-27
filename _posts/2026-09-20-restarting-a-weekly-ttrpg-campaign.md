@@ -168,5 +168,5 @@ For now, the next step is smaller than choosing the perfect game: put a
 Session Zero in the calendar, present two or three honest pitches, and see
 which one makes four to six people want to turn up next week.
 
->  there are monsters to hunt, dungeons to crawl, treasues to recover and mysteries to solve...
+>  there are monsters to hunt, dungeons to crawl, treasures to recover and mysteries to solve...
 

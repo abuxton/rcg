@@ -18,7 +18,7 @@ I suggested that high-level characters are interesting at an auction because
 the room already knows who they are. A lock is rarely the problem. Being seen
 opening it is.
 
-That makes the same premise a strong final iteration of the auction as a
+That makes the same premise a strong closing variation of the auction as a
 parlour Live Action Role Play (L(A)RP). The earlier proxy game put delegates
 in the room on somebody else's behalf. This version asks players to be the
 people whose names are on the invitations: veterans, patrons, diplomats and
@@ -161,6 +161,12 @@ This is the fifth post in the *Auction* series. It builds on all previous posts:
 2. [**The Auction as a heist: turn the keys around**]({{ '/posts/2026/09/09/the-auction-as-a-heist.html' | relative_url }}) — the heist variation and planning approach.
 3. [**The Auction by proxy: bids, secrets and a parlour L(A)RP**]({{ '/posts/2026/09/16/the-auction-proxies-and-parlour-larp.html' | relative_url }}) — proxy play and social leverage mechanics.
 4. [**The Auction for patrons: when the party has its own money**]({{ '/posts/2026/09/23/the-auction-for-established-adventurers.html' | relative_url }}) — high-level play with status and consequences.
+
+Later in the series:
+
+- [**The Auction layer cake**]({% post_url 2026-09-30-the-auction-layer-cake-collected %}): all four layers collected.
+- [**The Auction: a player primer**]({% post_url 2026-11-15-the-auction-player-primer %}): a spoiler-free player handout.
+- [**Not quite ready for DriveThruRPG**]({% post_url 2026-11-22-the-auction-player-primer-not-ready %}): why the primer is staying a work in progress.
 
 Browse all posts in this series via the tags:
 [**#the-auction**]({{ '/tags/#tag-the-auction' | relative_url }}) or [**#dungeons-and-dragons**]({{ '/tags/#tag-dungeons-and-dragons' | relative_url }})

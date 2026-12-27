@@ -72,7 +72,8 @@ What changes is the scale of the consequences. The characters have enough
 agency to reshape the auction house's future, so the GM needs to be ready to
 let them.
 
-Next week I will collect the whole series: guards, thieves, proxies and
+Next came [a parlour L(A)RP version]({% post_url 2026-09-27-the-auction-for-patrons-as-a-parlour-larp %}) of the patrons game, and
+then [the whole series collected]({% post_url 2026-09-30-the-auction-layer-cake-collected %}): guards, thieves, proxies and
 patrons, and the design principles that connect them.
 
 ## Series overview
@@ -82,6 +83,13 @@ This is the fourth post in the *Auction* series. It builds on:
 1. [**The Dwarven Auction: one page, one very busy hour**]({{ '/posts/2026/09/02/the-dwarven-auction-one-page-review.html' | relative_url }}) — the original security scenario and one-page review.
 2. [**The Auction as a heist: turn the keys around**]({{ '/posts/2026/09/09/the-auction-as-a-heist.html' | relative_url }}) — the heist variation and planning approach.
 3. [**The Auction by proxy: bids, secrets and a parlour L(A)RP**]({{ '/posts/2026/09/16/the-auction-proxies-and-parlour-larp.html' | relative_url }}) — proxy play and social leverage mechanics.
+
+Later in the series:
+
+- [**The Auction for patrons as a parlour L(A)RP**]({% post_url 2026-09-27-the-auction-for-patrons-as-a-parlour-larp %}): the patrons game as a parlour L(A)RP.
+- [**The Auction layer cake**]({% post_url 2026-09-30-the-auction-layer-cake-collected %}): all four layers collected.
+- [**The Auction: a player primer**]({% post_url 2026-11-15-the-auction-player-primer %}): a spoiler-free player handout.
+- [**Not quite ready for DriveThruRPG**]({% post_url 2026-11-22-the-auction-player-primer-not-ready %}): why the primer is staying a work in progress.
 
 Browse all posts in this series via the tags:
 [**#the-auction**]({{ '/tags/#tag-the-auction' | relative_url }}) or [**#dungeons-and-dragons**]({{ '/tags/#tag-dungeons-and-dragons' | relative_url }})

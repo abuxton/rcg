@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Fantasy and Science Fiction Short Stories from Campaign Notes"
-description: "How I turn campaign notes into short fiction, use self-publishing as an idea of a testing ground, and open new games with short story hooks."
+description: "How I turn campaign notes into short fiction, use self-publishing as a testing ground, and open new games with short story hooks."
 category: posts
 tags: ["writing", "short-stories", "fantasy", "science-fiction", "self-publishing", "campaigns", "ttrpg", "larp"]
 image:
@@ -41,7 +41,7 @@ That gives me better Session Zero material, better NPC voices, and stronger open
 I also like self-publishing short pieces because it creates a healthy deadline. A short story does
 not need to become a novel to be useful. It can stand on its own and still feed future game prep.
 
-For me, self-publishing short fiction (this space, previously zines, or small digital journals) is or a been:
+For me, self-publishing short fiction (this space, previously zines, or small digital journals) is, or has been:
 
 - a way to test whether a setting voice lands with readers
 - a way to archive campaign lore in a form players can actually read
@@ -58,9 +58,9 @@ lore lecture.
 
 I usually frame it as one of these:
 
-1. Observations of a possible NPC or Legendary character
-2. A snipit from a moment of adventure in the campaign world
-3. A journal page, an explorers diary or the comments of an academic
+1. Observations of a possible NPC or legendary character
+2. A snippet from a moment of adventure in the campaign world
+3. A journal page, an explorer's diary or the comments of an academic
 4. A transcript from a corporate or guild event
 
 In fantasy games this might be a temple archivist describing a border fortress after the watch
@@ -105,6 +105,8 @@ I will use it for:
 - my own short fiction written from campaign notes
 - commentary on public domain stories I use as campaign scaffolding
 - commentary on short fiction embedded in published game systems
+
+*Update, 27 December 2026:* in the end I used the existing `short-stories` tag rather than a new label.
 
 If you see that tag on future posts, expect drafts, hooks, and setting fragments that are meant to
 be played with, not just read once and shelved.

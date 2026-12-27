@@ -44,7 +44,7 @@ silhouettes. That does not mean every field needs to become a cyberpunk film
 set. A few practical lamps, coloured gels, a dark corridor and careful control
 of what is visible can do far more than trying to light an entire site.
 
-The point is not to reenact a particular strip. It is to make the players feel
+The point is not to re-enact a particular strip. It is to make the players feel
 like a group of recruits who have been dropped into the same sort of brutal
 universe: under-equipped, uncertain what their commanders know, and very aware
 that the briefing may have left out the important bit.

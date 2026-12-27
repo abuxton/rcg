@@ -27,7 +27,7 @@ the simple days.
 
 ## Summary: how the design actually changed
 
-Wizards' own "Making Magic" column (written by former head designer Mark
+Wizards' own "Making Magic" column (written by head designer Mark
 Rosewater) is the best primary source for this, and his ["30 years, part
 1"](https://magic.wizards.com/en/news/making-magic/30-years-part-1) and
 ["Stages of

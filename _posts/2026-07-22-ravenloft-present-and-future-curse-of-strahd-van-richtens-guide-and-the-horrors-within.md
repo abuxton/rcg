@@ -119,7 +119,7 @@ I will write a fuller response once I have spent more time with the material. Fo
 series closes here: a setting that started as a single module in 1983, became a full campaign
 world, survived the d20 transition through an unconventional collaboration, weathered a
 fourth-edition silence, came back to life under 5th edition, and has now produced new material
-four decades after a Welsh couple wrote a vampire into a castle in Barovia and changed what
+four decades after Tracy and Laura Hickman wrote a vampire into a castle in Barovia and changed what
 horror could mean in a tabletop game.
 
 That is a long shadow to cast from a cardboard module.

@@ -67,7 +67,7 @@ Before writing plot, I would lock these decisions first:
 - **Contract economy**: how credits, gear access and reputation are tracked
 - **Case structure**: how many branches each mission can support before prep explodes
 - **Safety framework**: player briefings, prop standards, and combat boundaries
-- **Tone guardrails**: gritty comic sci-fi, but still playable and fair at table
+- **Tone guardrails**: gritty comic sci-fi, but still playable and fair at the table
 
 If these are not stable, everything else becomes rework.
 

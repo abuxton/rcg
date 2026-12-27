@@ -12,7 +12,7 @@ comments: false
 share: true
 ---
 
-I wrote [AI Assistants and Gaming]({{ '/2024/06/01/AI-prompt-gms.html' | relative_url }}) back in 2024, and then revisited the whole topic in [AI in TTRPGs — Two Years On]({{ '/2026/04/26/ai-developments-revisited.html' | relative_url }}) a few weeks ago. If you have not read those, the short version is: AI has a place at the table, it is a plagiaristic device at its foundations, the ethics are complicated, and the tools have gotten considerably better since I first started writing about them in 2022. Go read those if you want the full picture, I will wait.
+I wrote [AI Assistants and Gaming]({{ '/2024/06/01/AI-prompt-gms.html' | relative_url }}) back in 2024, and then revisited the whole topic in [AI in TTRPGs — Two Years On]({{ '/2026/04/26/ai-developments-revisited.html' | relative_url }}) a few weeks ago. If you have not read those, the short version is: AI has a place at the table, it is a plagiaristic device at its foundations, the ethics are complicated, and the tools have got considerably better since I first started writing about them in 2022. Go read those if you want the full picture, I will wait.
 
 Back? Good.
 
@@ -75,6 +75,8 @@ The agents are consistent but they are not *surprising*. Human players bring gen
 The mechanical side requires attention. The system prompt engineering to keep agents reliably rolling dice, tracking spell slots, and respecting initiative order is not trivial. The orchestrator does a reasonable job but you need to stay across the game state yourself if you want to trust the output. Which is honestly fine, as the GM that is your job anyway, but worth knowing.
 
 The tool requires OpenAI API access and GitHub Copilot, which means it has running costs and is not entirely self-hostable in its current form. For anyone who has privacy concerns about their campaign content or is working on something commercially sensitive, that is a real limitation. A version that runs on local models via Ollama is on my list.
+
+*Update, 27 December 2026:* that version now exists. solo-dm runs on a local model on my own Mac, with no OpenAI or Copilot dependency; see [AI players, take two]({% post_url 2026-12-06-ai-players-take-two-running-the-party-on-my-own-mac %}).
 
 ---
 

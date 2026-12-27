@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Posts by Year: The Archive Up to 2024"
-description: "A structured index of all Red Circle Games posts from 2017 to 2025, organised by year with brief notes on each one."
+description: "A structured index of all Red Circle Games posts from 2017 to 2024 (there were none in 2025), organised by year with brief notes on each one."
 category: posts
 tags: ["rcg", "retrospective"]
 image:
@@ -108,7 +108,7 @@ campaign management.
 
 ### [LRP, LARP or to L(A)RP]({{ '/posts/2017/07/09/to-lrp-or-to-larp.html' | relative_url }})
 
-*1 July 2017 · Tags: LRP, LARP, L(A)RP, glossary, terminology*
+*9 July 2017 · Tags: LRP, LARP, L(A)RP, glossary, terminology*
 
 A look at the terminology of Live Action Role Play — why LRP, LARP and L(A)RP all exist, what
 the differences are (geographic, historical, political), and why the hobby probably needs a
@@ -367,5 +367,6 @@ in 2026.
 ---
 
 *This index covers all posts published before 2025. For posts from 2026 onwards, see the
+[home page]({{ '/' | relative_url }}) and the [tags page]({{ '/tags/' | relative_url }}); the
 [nine-year retrospective]({{ '/posts/2026/05/04/nine-years-of-red-circle-games.html' | relative_url }})
-and the individual post archives.*
+covers the themes.*
