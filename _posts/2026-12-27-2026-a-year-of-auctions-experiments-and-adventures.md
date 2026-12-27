@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "2026: a year of auctions, experiments and adventures"
-description: "A look back at everything Red Circle Games published in 2026, from one very busy auction house to a party of AI players, a three-part trip into the Mists, and a primer I decided not to publish."
+description: "A look back at everything Red Circle Games published in 2026, from one very busy auction house to a party of AI players, a three-part trip into the Mists, and a primer I decided was not ready."
 category: posts
 tags: ["rcg", "retrospective", "ttrpg", "larp", "the-auction", "self-publishing", "ai"]
 image:
@@ -12,12 +12,11 @@ comments: false
 share: true
 ---
 
-It is the strange flat week between Christmas and New Year. Nobody is entirely
-sure what day it is, the fridge is mostly cheese, and the dice have been
-quietly judging me from the shelf since the twenty-fourth. Betweenmas, in
-other words. The perfect time to look back.
+It is the strange flat week between Christmas and New Year, when nobody is
+entirely sure what day it is. Betweenmas, in other words. The perfect time to
+look back.
 
-And there is rather a lot to look back at. The first post of 2026 did not go
+Right then. There is rather a lot to look back at. The first post of 2026 did not go
 up until the end of April, which is very on brand. Then something odd
 happened: I kept going. Thirty-six posts later (thirty-seven, if you count
 this one, and I am going to), 2026 is comfortably the busiest year this blog
@@ -68,16 +67,16 @@ memorable characters.
 admitted to the folder of PDFs on my hard drive and made the case for bundles
 as a way of filling it that also does some good.
 [Film Inspiration for Delta Green]({% post_url 2026-06-29-film-inspiration-for-delta-green %})
-went looking for horror in enclosed spaces, from *The Keep* to *Dog Soldiers*,
-and was a great excuse to rewatch some deeply uncomfortable films.
+went looking for horror in enclosed spaces, from *The Keep* to *Dog Soldiers*:
+films that will tell you what a session should feel like better than any amount
+of reading the rulebook.
 
 In July I went into the Mists for three weeks. The *Ravenloft* series follows
 the setting from
 [the original module and second edition]({% post_url 2026-07-08-ravenloft-past-the-module-the-mist-and-the-second-edition %}),
 through [the d20 era under Sword and Sorcery Studios]({% post_url 2026-07-15-ravenloft-the-d20-era-sword-and-sorcery-studios-white-wolf %}),
 to [Curse of Strahd, Van Richten's Guide and what comes next]({% post_url 2026-07-22-ravenloft-present-and-future-curse-of-strahd-van-richtens-guide-and-the-horrors-within %}).
-It is the closest thing to a history project this blog has done, and the one
-I most enjoyed researching.
+It is the closest thing to a history project this blog has done.
 
 And then, because a blog about roleplaying games apparently needed one,
 [the evolution of Magic: The Gathering]({% post_url 2026-08-01-magic-the-gathering-evolution-of-design-and-formats %})
@@ -145,8 +144,9 @@ and in the AI players project, both of which are below.
 
 October was folklore month.
 [A Dullahan, a Deadline, and a Night at Highgate]({% post_url 2026-10-04-vaesen-dullahan-highgate-session-review %})
-reviewed a low-preparation *Vaesen* session that worked far better than I had
-any right to expect.
+reviewed a low-preparation *Vaesen* session for three investigators near
+Highgate Cemetery. It was dark, tense, and rather more straightforward to
+prepare than I expected.
 [Making a One-Page Vaesen Mystery]({% post_url 2026-10-11-making-a-vaesen-dullahan-scenario %})
 turned that session into *The Head in the Hatbox*, a standalone scenario
 another group could run, and
@@ -173,12 +173,12 @@ the PDF is the easy part; the permissions are the real work.
 [The Auction: a player primer]({% post_url 2026-11-15-the-auction-player-primer %})
 brought the auction back as a spoiler-free handout laid out in Homebrewery.
 
-And then, my favourite decision of the year:
+And then the decision of the year:
 [not quite ready for DriveThruRPG]({% post_url 2026-11-22-the-auction-player-primer-not-ready %}).
 The primer looked like a product. It had a cover page and everything. It was
 not ready, because it still needed human writing, human review and artwork I
-am happy to stand behind, and I am not using AI-generated art for it. So I did
-not press the button. I am oddly proud of that.
+am happy to stand behind, and I am not using AI-generated art for it. It was
+not ready, so I did not press the button.
 
 [Kickstarter, TTRPGs, and the Art of Pledging Before Breakfast]({% post_url 2026-11-29-kickstarter-and-ttrpg-development %})
 looked at crowdfunding through the campaigns I have backed, and at
@@ -208,7 +208,7 @@ covers the rebuild: a local model on my own Mac, a small engine that keeps
 every number, and players who can whisper behind my back, all pointed at
 *The Dwarven Auction* as the first test.
 
-Which leaves the funniest post of the year.
+Which brings me to the irony of the year.
 
 ---
 
@@ -224,8 +224,8 @@ Three months later I published
 [The AI party is ready. The human table is not.]({% post_url 2026-12-13-the-ai-party-is-ready-the-human-table-is-not %})
 I have built a party of players who will turn up at any hour, in character,
 without a boiler engineer arriving "sometime between eight and one". I have
-still not got a human table together. If there is a more TTRPG sentence than
-that, I have not met it.
+still not got a human table together. That Session Zero is still not in the
+calendar. Scheduling really is the true final boss of the hobby.
 
 ---
 
@@ -248,10 +248,11 @@ getting better. The hard questions are about licences, community content
 programmes, artwork and whose work you are standing on. I would rather learn
 that slowly in public than quickly by mistake.
 
-**Tools are only useful if they serve the table.** I said that in 2017 and I
-am still saying it. The AI work this year was interesting precisely because I
-kept asking what it was for, and the honest answer in December is that the
-table I actually need is made of people.
+**Tools are only useful if they serve the table.** It is the point I keep
+coming back to in these AI posts. solo-dm was never meant to replace the
+people at the table: it is for practising, for testing a scenario before real
+players meet it, and for the odd evening when nobody else is free. The AI
+party can stand in for an absent friend. It cannot replace the friend.
 
 ---
 
@@ -298,8 +299,9 @@ table.
 
 ## Into 2027
 
-I am not going to promise a roadmap. The last time I promised anything on
-this blog, a Strontium Dog L(A)RP took nine years to reach a first draft.
+I am not going to promise a roadmap. I am the man who kept a Bad Company
+file in his drafts from 2017 to 2026 containing the title, some tags and
+absolutely no useful thoughts. Promises are not my strong suit.
 
 But I know what I would like. I would like to sit down with real people,
 probably over *Blades in the Dark* or *Dragonbane*, and roll some dice. I
@@ -309,3 +311,5 @@ memory of a game rather than the promise of one.
 
 Thank you for reading this year, whichever thread you followed. Have a lovely
 betweenmas, eat the last of the cheese, and I will see you at the table.
+
+> 🤖 **AI co-author:** [Claude Code](https://claude.com/claude-code)
