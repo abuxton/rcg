@@ -139,11 +139,24 @@ Canonical spellings to use instead of common variants:
 
 ### Writing style
 
-- **Voice**: personal, first-person, informal but thoughtful
+- **Voice**: personal, first-person, informal but thoughtful. The author is
+  **Northern, English (UK)**, and the humour is **slightly self-deprecating**:
+  the joke is more often on him than on anyone else. This blog is the softer,
+  more reflective of his two, so keep the warmth and curiosity and let the
+  jokes sit lightly
 - **Energy**: use animated, conversational language rather than dry or formal
   report prose; vary sentence rhythm and make room for personality
 - **Humour**: use light humour, gentle sarcasm, illustrative comparisons, and
   natural British colloquialisms where they clarify the point
+- **No forced dialect**: natural, modern Northern English only. Never "nowt",
+  "summat", "owt" or anything like them: he's Northern and English, not an
+  1800s peasant
+- **Never invent the author's experiences**: no made-up sessions, events,
+  players, conversations, opinions, memories or relatives. Write only what he
+  said or did; if a line needs a personal detail you don't have, ask, or leave
+  it out
+- **Use his own words**: when he's described something in the session, use
+  his phrasing over a polished one of your own
 - **Reference voice**: read several older posts on the same subject before
   drafting; match their openings, rhetorical questions, concrete imagery, and
   self-aware asides rather than imposing a generic editorial style

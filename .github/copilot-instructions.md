@@ -97,7 +97,10 @@ share: true
 ### Writing style (enforced)
 
 - **Voice**: first-person, personal, reflective — this is a hobby blog, not a publication
-- **Tone**: informal but thoughtful; conversational and opinionated
+- **Tone**: informal but thoughtful; conversational and opinionated, with light humour
+- **Author**: Northern, English (UK), slightly self-deprecating — natural modern Northern English, never forced dialect such as "nowt" or "summat"
+- **No invented experiences**: never make up the author's sessions, players, opinions, memories or relatives; ask, or leave it out
+- **His words first**: reuse the author's own phrasing from the conversation over polished alternatives
 - **English**: British spelling — `colour`, `organisation`, `licence` (noun), `practise` (verb),
   `recognise`, `programme`, `artefact`, `manoeuvre`
 - **Acronyms**: expand on first use — `Live Action Role Play (L(A)RP)`, then use `L(A)RP`
