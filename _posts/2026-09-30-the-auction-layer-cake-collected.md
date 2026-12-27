@@ -24,7 +24,7 @@ answered every question.
 
 ## Series overview
 
-This is the final post in the *Auction* series. It builds on all previous posts and collects their design lessons:
+This post collects the first five posts in the *Auction* series and their design lessons. (The series carried on afterwards with [a player primer]({% post_url 2026-11-15-the-auction-player-primer %}) and [why it is not ready yet]({% post_url 2026-11-22-the-auction-player-primer-not-ready %}).)
 
 1. [**The Dwarven Auction: one page, one very busy hour**]({{ '/posts/2026/09/02/the-dwarven-auction-one-page-review.html' | relative_url }}) — the original security scenario and one-page review.
 2. [**The Auction as a heist: turn the keys around**]({{ '/posts/2026/09/09/the-auction-as-a-heist.html' | relative_url }}) — the heist variation and planning approach.
@@ -79,9 +79,9 @@ reasons to talk to one another, not when the room has enough fake treasure.
 This *Auction* series demonstrates how a single compact premise can support
 diverse play styles without losing coherence. Each post builds on the insights
 of previous posts, exploring the same venue and situation from different angles:
-security, theft, proxy politics, high-level play, and finally an organized
+security, theft, proxy politics, high-level play, and finally an organised
 L(A)RP event. The design lessons apply whether you're running an RPG session,
-organizing a heist game, or hosting a parlour event.
+organising a heist game, or hosting a parlour event.
 
 ## A respectful starting point
 

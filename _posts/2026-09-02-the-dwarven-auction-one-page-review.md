@@ -60,12 +60,23 @@ mandatory encounter. A short adventure needs room to breathe.
 That open structure is what made me start sketching variations. The next posts
 look at the same auction house from the other side of the locks: first as a
 heist, then as a web of proxies and finally as a gathering for established
-adventurers.
+adventurers. The whole series is now collected in
+[The Auction layer cake]({% post_url 2026-09-30-the-auction-layer-cake-collected %}).
 
 ## Series note
 
 This is the first post in the *Auction* series. Later posts explore the same
 one-page adventure from different viewpoints and build on the ideas introduced here.
+
+Later in the series:
+
+- [**The Auction as a heist**]({% post_url 2026-09-09-the-auction-as-a-heist %}): the heist variation.
+- [**The Auction by proxy**]({% post_url 2026-09-16-the-auction-proxies-and-parlour-larp %}): proxies and a parlour L(A)RP.
+- [**The Auction for patrons**]({% post_url 2026-09-23-the-auction-for-established-adventurers %}): high-level play.
+- [**The Auction for patrons as a parlour L(A)RP**]({% post_url 2026-09-27-the-auction-for-patrons-as-a-parlour-larp %}): the patrons game as a parlour L(A)RP.
+- [**The Auction layer cake**]({% post_url 2026-09-30-the-auction-layer-cake-collected %}): all four layers collected.
+- [**The Auction: a player primer**]({% post_url 2026-11-15-the-auction-player-primer %}): a spoiler-free player handout.
+- [**Not quite ready for DriveThruRPG**]({% post_url 2026-11-22-the-auction-player-primer-not-ready %}): why the primer is staying a work in progress.
 
 Browse all posts in this series via the tags:
 [**#the-auction**]({{ '/tags/#tag-the-auction' | relative_url }}) or [**#dungeons-and-dragons**]({{ '/tags/#tag-dungeons-and-dragons' | relative_url }})

@@ -84,7 +84,7 @@ trade information and make promises they may not keep. It is an excellent
 frame for players who enjoy character interaction but still want the evening
 to move somewhere.
 
-Next week I will look at the same building for characters who no longer need a
+In [the next post]({% post_url 2026-09-23-the-auction-for-established-adventurers %}) I look at the same building for characters who no longer need a
 patron's credit note: powerful adventurers invited to the sale in their own
 right.
 
@@ -94,6 +94,14 @@ This is the third post in the *Auction* series. It builds on:
 
 1. [**The Dwarven Auction: one page, one very busy hour**]({{ '/posts/2026/09/02/the-dwarven-auction-one-page-review.html' | relative_url }}) — the original security scenario and one-page review.
 2. [**The Auction as a heist: turn the keys around**]({{ '/posts/2026/09/09/the-auction-as-a-heist.html' | relative_url }}) — the heist variation and planning approach.
+
+Later in the series:
+
+- [**The Auction for patrons**]({% post_url 2026-09-23-the-auction-for-established-adventurers %}): high-level play.
+- [**The Auction for patrons as a parlour L(A)RP**]({% post_url 2026-09-27-the-auction-for-patrons-as-a-parlour-larp %}): the patrons game as a parlour L(A)RP.
+- [**The Auction layer cake**]({% post_url 2026-09-30-the-auction-layer-cake-collected %}): all four layers collected.
+- [**The Auction: a player primer**]({% post_url 2026-11-15-the-auction-player-primer %}): a spoiler-free player handout.
+- [**Not quite ready for DriveThruRPG**]({% post_url 2026-11-22-the-auction-player-primer-not-ready %}): why the primer is staying a work in progress.
 
 Browse all posts in this series via the tags:
 [**#the-auction**]({{ '/tags/#tag-the-auction' | relative_url }}) or [**#dungeons-and-dragons**]({{ '/tags/#tag-dungeons-and-dragons' | relative_url }})

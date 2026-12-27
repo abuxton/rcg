@@ -105,7 +105,7 @@ theme provide the visual identity for now.
 I have used artificial intelligence (AI) as a tool for writing, layout and
 production, but I will not use AI-generated artwork in this publication.
 I would rather leave space for artwork than fill it that way. I plan to
-follow up with an article about finding artists, sourcing artwork and
+follow up (tracked in [issue #94](https://github.com/abuxton/rcg/issues/94)) with an article about finding artists, sourcing artwork and
 exploring open-source and openly licensed art, including what its licences
 allow.
 
@@ -117,6 +117,8 @@ source illustrations, update and review the layout, and check the relevant
 rights and platform requirements before deciding where to release it.
 For now, the shared Homebrewery version and Markdown are a way to see the
 work in progress, not a finished marketplace publication.
+
+*Update, 27 December 2026:* the follow-up, [not quite ready for DriveThruRPG]({% post_url 2026-11-22-the-auction-player-primer-not-ready %}), explains where this landed.
 
 ## Where it fits in the series
 

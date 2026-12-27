@@ -17,7 +17,7 @@ About two years ago I finally published a post I had been sitting on since 2017 
 
 So the short version of what I said back then was; AI has a place, it's a plagiaristic device, use it responsibly at home and be a conscious consumer when it comes to commercial use of AI generated material. I also said we'd inevitably see an actual AI take a role in a LARP or TTRPG scenario, and I wasn't wrong.
 
-Two years is a long time in the AI world. A *very* long time. So lets have a look at what changed, what landed, what fell over and what the TTRPG community has been doing with it all in the meantime.
+Two years is a long time in the AI world. A *very* long time. So let's have a look at what changed, what landed, what fell over and what the TTRPG community has been doing with it all in the meantime.
 
 ---
 
@@ -93,7 +93,7 @@ The artist community's concerns have not gone away and the witch hunts and false
 
 Roughly where I expected, to be honest. Faster than expected in some areas, slower in others. The tools are better, the local model option changes the privacy calculus meaningfully, the platform integrations are real if uneven, and the ethics remain complicated.
 
-My actual usage since the last post has not changed dramatically. Random encounter tables, NPC outlines, flavour text for a location, all still good applications. Stat blocks and mechanical content, still better done by hand or by a human-curated tool like D&D Beyond. AI music ambiance via [Suno](https://suno.com/) for session background has genuinely improved my games and I would not have said that two years ago.
+My actual usage since the last post has not changed dramatically. Random encounter tables, NPC outlines, flavour text for a location, all still good applications. Stat blocks and mechanical content, still better done by hand or by a human-curated tool like D&D Beyond. AI music ambience via [Suno](https://suno.com/) for session background has genuinely improved my games and I would not have said that two years ago.
 
 The thing I would add to my 2024 advice is this: the local model option is now worth trying. If you have a reasonably capable machine and you are at all technically inclined, running Ollama locally with a couple of relevant models removes the biggest objection many people have to AI game prep tools, which is the question of where your content goes. Your homebrew world is yours, your prep notes are yours, and they can stay that way.
 
