@@ -150,7 +150,7 @@ as a lesson in making the edges of the frame do some work. The rest of my
 [Inspiration]({% post_url 2017-05-16-inspiration %}) advice still stands
 too: take it from everywhere, and don't be precious about mixing genres.
 
-Find a room. Find a circle. Find a coloured bulb. Step in.
+Find a room. Gather some friends or acquaintances. Find a circle. Find a coloured bulb. Step in.
 
 ---
 
